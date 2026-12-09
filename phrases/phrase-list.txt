@@ -1,0 +1,277 @@
+EconLink — 275 готовых формулировок
+
+1. Define ...
+2. Define the term ...
+3. What is meant by ...?
+4. Identify one ...
+5. Identify two ...
+6. State two ...
+7. Explain two ...
+8. Explain why ...
+9. Explain how ...
+10. Explain the difference between ... and ...
+11. Explain the relationship between ... and ...
+12. Analyse how ...
+13. Analyse why ...
+14. Analyse the effects of ... on ...
+15. Discuss whether ...
+16. Discuss the advantages and disadvantages of ...
+17. Discuss whether ... is the best way to ...
+18. Using information from the extract, ...
+19. Using the information in the table, ...
+20. Using the information in Fig. ..., ...
+21. Calculate the percentage change in ...
+22. Calculate the rate of inflation between ... and ...
+23. Show your working.
+24. Give your answer to two decimal places.
+25. (2 marks)
+26. (4 marks)
+27. (6 marks)
+28. (8 marks)
+29. (n marks)
+30. [n]
+31. Which of the following is most likely to ...
+32. Which statement is correct?
+33. Which statement about ... is correct?
+34. Which combination of policies ...
+35. Which combination of policies is most likely to reduce inflation?
+36. What is the most likely effect of ...
+37. What is most likely to cause ...
+38. Which group is most likely to benefit from ...
+39. Which row is correct?
+40. What will happen to ...?
+41. A)
+42. B)
+43. C)
+44. D)
+45. increase
+46. decrease
+47. remain the same
+48. rise
+49. fall
+50. ceteris paribus
+51. in the short run
+52. in the long run
+53. inflation
+54. deflation
+55. disinflation
+56. the rate of inflation
+57. the general price level
+58. a sustained rise in the general price level
+59. a sustained fall in the general price level
+60. consumer prices index (CPI)
+61. weighted price index
+62. basket of goods and services
+63. base year
+64. household expenditure survey
+65. The consumer prices index rose from ... to ...
+66. The rate of inflation fell from ...% to ...%
+67. demand-pull inflation
+68. cost-push inflation
+69. wage-price spiral
+70. purchasing power
+71. real income
+72. real wages
+73. people on fixed incomes
+74. savers and borrowers
+75. menu costs
+76. international competitiveness
+77. an increase in interest rates
+78. contractionary fiscal policy
+79. contractionary monetary policy
+80. supply-side policies
+81. Explain two causes of inflation.
+82. Explain the effects of inflation on ...
+83. living standards
+84. real GDP per head
+85. Human Development Index (HDI)
+86. life expectancy at birth
+87. mean years of schooling
+88. expected years of schooling
+89. GNI per head at purchasing power parity (PPP)
+90. distribution of income
+91. informal economy
+92. Compare the living standards in ... and ...
+93. Identify two indicators of living standards.
+94. Discuss whether HDI is a better measure of living standards than real GDP per head.
+95. absolute poverty
+96. relative poverty
+97. poverty line
+98. basic necessities
+99. redistribution of income
+100. progressive tax
+101. state benefits
+102. national minimum wage
+103. cycle of poverty
+104. alleviate poverty
+105. Explain two causes of poverty.
+106. Discuss whether ... is the best way to reduce poverty.
+107. Discuss whether or not ...
+108. Discuss whether a cut in interest rates will ...
+109. Discuss whether a rise in interest rates will ...
+110. Discuss whether a cut in income tax will ...
+111. Discuss whether an increase in government spending will ...
+112. Discuss whether a government should ...
+113. Discuss whether a central bank should ...
+114. Discuss whether monetary policy is more effective than fiscal policy.
+115. Analyse how a cut in interest rates could ...
+116. Analyse how a rise in interest rates could ...
+117. Analyse how expansionary fiscal policy could ...
+118. Analyse how contractionary fiscal policy could ...
+119. Analyse how a government could use fiscal policy to ...
+120. Analyse how a central bank could use monetary policy to ...
+121. Analyse the effect of ... on ...
+122. Explain two reasons why a government ...
+123. Explain two reasons for government spending.
+124. Explain two reasons why a government levies taxes.
+125. Explain two principles of taxation.
+126. Explain two macroeconomic aims of a government.
+127. Explain two limitations of fiscal policy.
+128. Explain two limitations of monetary policy.
+129. Explain why there may be a conflict between ... and ...
+130. Explain how a change in interest rates may affect ...
+131. Define the term fiscal policy.
+132. Define the term monetary policy.
+133. Define the term budget deficit.
+134. Define the term national debt.
+135. Define the term progressive tax.
+136. Define the term regressive tax.
+137. Define the term quantitative easing.
+138. Identify two macroeconomic aims of a government.
+139. Identify two fiscal policy measures.
+140. Identify two monetary policy measures.
+141. Identify two examples of a direct tax.
+142. Calculate the budget deficit.
+143. Calculate the average rate of tax.
+144. macroeconomic aims
+145. full employment
+146. price stability
+147. balance of payments stability
+148. general price level
+149. real GDP
+150. productive capacity
+151. fiscal policy
+152. expansionary fiscal policy
+153. government spending
+154. budget deficit
+155. budget surplus
+156. balanced budget
+157. national debt
+158. direct tax
+159. indirect tax
+160. regressive tax
+161. proportional tax
+162. corporation tax
+163. sales tax (VAT)
+164. transfer payments
+165. disposable income
+166. principles of taxation
+167. crowding out
+168. time lags
+169. monetary policy
+170. central bank
+171. rate of interest
+172. cost of borrowing
+173. reward for saving
+174. money supply
+175. foreign exchange rate
+176. appreciation of the currency
+177. depreciation of the currency
+178. hot money flows
+179. inflation target
+180. quantitative easing (QE)
+181. aggregate demand
+182. which increases aggregate demand
+183. which reduces aggregate demand
+184. derived demand for labour
+185. It depends on ...
+186. On the other hand,
+187. Therefore,
+188. Consequently,
+189. As a result,
+190. because
+191. However,
+192. In the short term ..., but in the long term ...
+193. If there is spare capacity, ...
+194. Overall,
+195. Define the term supply-side policy
+196. Identify two supply-side policy measures
+197. Explain how education and training can increase productive capacity
+198. Explain how a cut in income tax may increase the supply of labour
+199. Explain how a cut in corporation tax may increase investment
+200. Explain how privatisation could increase efficiency
+201. Explain how deregulation could increase total supply
+202. Explain how labour market reforms could reduce unemployment
+203. Analyse how supply-side policies can reduce unemployment
+204. Analyse how supply-side policies can reduce inflation
+205. Analyse how supply-side policies can improve the current account
+206. Explain two disadvantages of supply-side policies
+207. Discuss whether or not supply-side policies are the best way to reduce unemployment
+208. labour productivity
+209. education and training
+210. labour market reforms
+211. reducing trade union power
+212. cutting unemployment benefits
+213. deregulation
+214. privatisation
+215. improving infrastructure
+216. research and development (R&D)
+217. an incentive to work
+218. a long time lag
+219. occupational mobility of labour
+220. geographical mobility of labour
+221. Define the term economic growth
+222. Define the term gross domestic product (GDP)
+223. Define the term recession
+224. Explain the difference between nominal GDP and real GDP
+225. Calculate the percentage change in real GDP between
+226. Describe the phases of the business cycle
+227. Explain two causes of economic growth
+228. Explain two causes of a recession
+229. Explain the difference between actual and potential economic growth
+230. Explain, using a PPC diagram, how economic growth can be shown
+231. Explain why an economy's PPC may shift inwards
+232. Explain two benefits of economic growth
+233. Explain two costs of economic growth
+234. Analyse how economic growth may reduce unemployment
+235. Analyse the possible consequences of a recession for an economy
+236. Discuss whether or not economic growth always benefits an economy
+237. nominal GDP
+238. at constant prices
+239. at current prices
+240. two consecutive quarters of negative economic growth
+241. boom, recession, slump, recovery
+242. actual economic growth
+243. potential economic growth
+244. an outward shift of the PPC
+245. a movement from inside the PPC towards the curve
+246. spare capacity
+247. depletion of non-renewable resources
+248. pollution and other negative externalities
+249. Define the term unemployment
+250. Define the term labour force
+251. Calculate the unemployment rate
+252. Explain two methods of measuring unemployment
+253. Explain why official unemployment figures may be inaccurate
+254. Describe how the pattern of employment changes as an economy develops
+255. Explain two reasons why more women have joined the labour force
+256. Define the term frictional unemployment
+257. Define the term structural unemployment
+258. Define the term cyclical unemployment
+259. Explain two causes of unemployment
+260. Explain two consequences of unemployment for the unemployed
+261. Analyse the consequences of high unemployment for an economy
+262. Explain how a government could reduce structural unemployment
+263. Analyse how a government could reduce cyclical unemployment
+264. Discuss whether or not economic growth will always reduce unemployment
+265. willing and able to work
+266. actively seeking work
+267. the claimant count
+268. the labour force survey (ILO measure)
+269. frictional unemployment
+270. structural unemployment
+271. cyclical (demand-deficient) unemployment
+272. seasonal unemployment
+273. technological unemployment
+274. primary, secondary and tertiary sectors
+275. formal and informal employment

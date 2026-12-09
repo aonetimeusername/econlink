@@ -1,0 +1,2142 @@
+EconLink - 265 ready answers (OPTN -> Ready answers, or F4 then F4)
+
+1. Explain the role of government in an economy.
+   Point 1: provider of goods the market fails to provide
+   L1: The government provides public goods, such as defence and street lighting, which the market will not provide, and provides or subsidises merit goods such as education and healthcare.
+   L3: This is because firms cannot make non-payers pay for public goods (free riders), and merit goods would be under-consumed if left to the market; therefore without the government too little would be provided.
+   Point 2: manager of the economy
+   L1: The government manages the economy with fiscal and supply-side policy (monetary policy is usually run by the central bank).
+   L3: It does this to achieve the macroeconomic aims (growth, jobs, low inflation); for example, it can raise its spending in a recession, and as a result output and jobs may rise.
+   Also: it taxes or regulates demerit goods and external costs (e.g. pollution); regulates markets (competition law, consumer protection, minimum wage); is a producer and employer (state-owned firms, public sector workers); redistributes income through taxes and benefits.
+   Avoid: saying the government sets interest rates - it is usually the central bank.
+
+2. Describe the role of government locally, nationally and internationally.
+   Locally (local government / council):
+   - local services: refuse collection, local roads, parks, schools
+   - raises local taxes; plans local housing and transport
+   Nationally (central government):
+   - defence, police, national health and education systems
+   - sets national taxes, laws and regulations
+   - macroeconomic policy (fiscal, supply-side) for the whole country
+   Internationally:
+   - trade agreements, tariffs and quotas
+   - membership of international bodies (e.g. WTO)
+   - foreign aid; cooperation on climate change and pollution.
+
+3. State the macroeconomic aims of a government.
+   - economic growth (a sustained rise in real GDP)
+   - low unemployment / full employment
+   - stable prices / low and stable inflation
+   - balance of payments stability (current account)
+   - redistribution of income (less inequality)
+   (Some governments also aim to protect the environment.)
+
+4. Explain two macroeconomic aims of a government.
+   Point 1: economic growth
+   L1: Economic growth is an increase in real GDP (output).
+   L3: It is an aim because higher output raises incomes and tax revenue; as a result, living standards rise.
+   Point 2: low unemployment
+   L1: Low unemployment means most people who want a job have one.
+   L3: It is an aim because people in work produce output and earn incomes; therefore the economy avoids lost output, poverty and spending on benefits.
+   Also: low and stable inflation protects the purchasing power of money and keeps exports competitive; balance of payments stability; a fairer distribution of income.
+
+5. Explain why a government aims to achieve economic growth.
+   Point 1: higher living standards and jobs
+   L1: Economic growth is an increase in real GDP (output).
+   L3: Because output rises, real incomes rise; therefore material living standards rise. Firms produce more, so they need more workers; as a result, unemployment falls.
+   Point 2: more tax revenue
+   L1: Growth raises tax revenue without raising tax rates.
+   L3: Because incomes and spending rise, more tax is paid; consequently the government can spend more on healthcare, education and infrastructure, and growth can reduce poverty and the budget deficit.
+   Also: growth raises business confidence, so firms may invest more.
+   Avoid: say REAL GDP (adjusted for inflation), not just GDP.
+
+6. Explain why a government aims for low unemployment.
+   Point 1: lost output and poverty
+   L1: Full employment means (almost) everyone who wants to work at the current wage rate has a job.
+   L3: Unemployed workers are unused resources, so output is lost and the economy is inside its PPC. The unemployed also have low incomes; as a result, there is poverty.
+   Point 2: cost to the government
+   L1: Unemployment means the government spends more on unemployment benefits.
+   L3: Because it also receives less income tax and indirect tax revenue, its budget is squeezed; consequently there is an opportunity cost: less is left for schools and hospitals.
+   Also: workers lose skills the longer they are out of work; social problems such as crime, stress and ill health.
+
+7. Explain why a government aims to achieve price stability.
+   Point 1: purchasing power
+   L1: Price stability means low and stable inflation (a target of about 2%).
+   L3: Because prices rise only slowly, the purchasing power of money is protected; therefore people on fixed incomes and savers are not made worse off.
+   Point 2: confidence and competitiveness
+   L1: Stable prices mean less uncertainty for firms.
+   L3: Because firms can plan, they invest with more confidence. Exports also stay price competitive; as a result, the current account is helped.
+   Also: it avoids menu costs, shoe-leather costs and a wage-price spiral.
+   Avoid: inflation is a rise in the GENERAL price level. The aim is low inflation, not falling prices (deflation).
+
+8. Define the term balance of payments stability.
+   - the current account of the balance of payments is roughly in balance over time
+   - export earnings are about equal to import spending
+   - no large or long-lasting current account deficit or surplus
+   (A small deficit in one year is fine if it is matched by surpluses in later years.)
+
+9. Explain why a government aims for balance of payments stability.
+   Point 1: debt and lost jobs
+   L1: A persistent current account deficit must be financed by borrowing from abroad or selling assets.
+   L3: Therefore foreign debt builds up. A deficit may also show that domestic firms are not competitive; consequently jobs are lost in exporting and import-competing industries.
+   Point 2: exchange rate and inflation
+   L1: A deficit puts downward pressure on the exchange rate.
+   L3: Because the currency falls, imports become dearer; as a result, there is imported inflation.
+   Also: a large surplus means other countries have deficits, so there is a risk of retaliation (trade restrictions against exports); stability keeps the confidence of foreign investors.
+
+10. Define the term redistribution of income.
+   - transferring income from higher-income groups to lower-income groups
+   - to reduce income inequality (a more equal distribution)
+   - e.g. by progressive taxes and transfer payments (benefits).
+
+11. Explain why a government aims to redistribute income.
+   Point 1: less poverty and more fairness
+   L1: Redistribution reduces poverty.
+   L3: Because income moves to low-income households, they can afford necessities, so poverty falls; in addition, the gap between rich and poor, which many see as unfair, becomes smaller (equity).
+   Point 2: spending and growth
+   L1: Poorer households spend a larger share of any extra income.
+   L3: Therefore consumption and aggregate demand rise. The poor also get better access to education and healthcare; as a result, they become more productive workers, which helps economic growth.
+   Also: it reduces social problems such as crime and unrest.
+
+12. Explain how a government can redistribute income.
+   Point 1: progressive income tax
+   L1: With a progressive income tax, higher earners pay a larger percentage of their income in tax.
+   L3: Therefore the gap between high and low incomes after tax becomes smaller, and the revenue can be used to help the poor.
+   Point 2: transfer payments
+   L1: The government pays transfer payments to the poor, such as unemployment benefit and pensions.
+   L3: Because these raise the incomes of the poorest households, income moves from higher-income to lower-income groups; as a result, inequality falls.
+   Also: free or subsidised education and healthcare (worth more as a share of income to the poor); a national minimum wage; lower indirect taxes on necessities (food), as these are regressive; taxes on wealth and inheritance.
+
+13. Explain why there may be a conflict between economic growth and low inflation.
+   Point 1: demand-pull inflation
+   L1: Growth often comes from rising aggregate demand, as consumers and firms spend more.
+   L3: If AD rises faster than productive capacity, there is excess demand; because resources are scarce, firms near full capacity raise prices. As a result, there is demand-pull inflation.
+   Point 2: cost-push inflation
+   L1: Growth raises the demand for workers.
+   L3: Therefore wages rise; consequently firms' costs rise and there is cost-push inflation. So policies to boost growth may raise inflation, and contractionary policy to cut inflation slows growth.
+   Note: there is less conflict if growth comes from the supply side, i.e. more productive capacity.
+
+14. Explain why there may be a conflict between low unemployment and low inflation.
+   Point 1: higher aggregate demand
+   L1: To cut unemployment, the government raises aggregate demand.
+   L3: Because more people are employed, they have more income and spend more; therefore there is demand-pull inflation.
+   Point 2: scarce labour
+   L1: As unemployment falls, labour becomes scarce.
+   L3: Therefore firms compete for workers and wages rise; consequently there is cost-push inflation. In reverse, to cut inflation AD is reduced (e.g. higher interest rates), so firms sell less, cut output and need fewer workers; as a result, unemployment rises. So there is a trade-off.
+
+15. Explain why economic growth may conflict with balance of payments stability.
+   Point 1: more imports
+   L1: Growth raises incomes, so households buy more, including imports.
+   L3: Firms also import more raw materials and capital goods. If export earnings do not rise as fast, import spending may exceed export revenue; as a result, there is a current account deficit.
+   Point 2: inflation
+   L1: Rising AD may cause inflation.
+   L3: Therefore exports become less price competitive; consequently the deficit worsens.
+   Note: there is less conflict if growth is export-led.
+
+16. Explain why redistribution of income may conflict with economic growth.
+   Point 1: higher taxes on high earners
+   L1: Redistribution uses higher (progressive) taxes on high earners.
+   L3: Because the reward for working, enterprise and investing is lower, some people work less, avoid tax or move abroad; as a result, firms invest less, productive capacity is lower and growth is slower.
+   Point 2: benefits
+   L1: Redistribution also uses benefits for the poor.
+   L3: Generous benefits may reduce the incentive to find work; therefore fewer people may work, which can slow growth.
+   However, spending on education and health for the poor can raise productivity and growth, so it is not always a conflict.
+
+17. Analyse how a policy to reduce inflation may increase unemployment.
+   Point 1: higher interest rates
+   L1: To cut inflation, AD is reduced (contractionary policy), e.g. the central bank raises interest rates.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment rose from 5.9% to 6.8%". Here: households and firms with loans pay more.
+   L3: Because borrowing is dearer and saving more rewarding, consumption and investment fall; therefore AD falls and demand-pull inflation falls. Consequently firms sell less and cut output; because the demand for labour is derived from the demand for products, they make workers redundant or stop recruiting, so unemployment rises.
+   Point 2: higher taxes or lower government spending
+   L1: The government may also raise taxes or cut its spending.
+   L2: Use the case: compare its figures for taxes or government spending. Here: households have less disposable income, so firms sell less.
+   L3: Therefore spending and AD fall; as a result, firms need fewer workers, so cyclical unemployment rises and the two aims conflict.
+   Also: higher interest rates make the currency appreciate, so exports are dearer and jobs are lost in export industries.
+
+18. Discuss whether a government can achieve all its macroeconomic aims at the same time.
+   For (why it may be possible)
+   L1: Supply-side policies (education, training, infrastructure) raise productive capacity.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: workers who gain skills and firms that become more productive.
+   L3: Therefore the economy can grow with low inflation, and better skills reduce structural unemployment. Because firms become more productive, exports become more competitive; as a result, the current account improves. In a recession there is spare capacity, so higher AD raises output and jobs with little extra inflation.
+   Against (why it may not)
+   L4: However, near full capacity, demand-led growth causes demand-pull inflation, and lower unemployment leads to wage rises and cost-push inflation; higher incomes also mean more imports and a current account deficit.
+   L4: On the other hand, higher interest rates to cut inflation slow growth and raise unemployment, and higher taxes to redistribute income cause disincentives and slower growth.
+   L4: However, external shocks (oil prices, world recession) cannot be controlled, and supply-side policies take years to work.
+   Conclusion: Overall, it depends on the state of the economy (spare capacity or not), the policies used and the time period. In the short run governments usually have to prioritise.
+
+19. Discuss whether economic growth is the most important macroeconomic aim.
+   For (why it may be most important)
+   L1: Economic growth means higher real incomes and so higher living standards.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: workers who find jobs and people who use public services.
+   L3: Because firms produce more, they need more workers, so unemployment falls. Therefore tax revenue rises, which pays for better public services and a smaller budget deficit without higher tax rates; as a result, other aims such as less poverty become easier to achieve.
+   Against (why it may not be)
+   L4: However, growth may cause inflation and a current account deficit, and its benefits may go to the rich, so inequality rises.
+   L4: On the other hand, growth can bring pollution and depletion of resources, which lower the quality of life, and real GDP does not measure well-being fully.
+   L4: However, it depends on the main problem: if inflation is very high, stable prices may be more urgent than faster growth.
+   Conclusion: Overall, it depends on the main problem the economy faces: in a recession with high cyclical unemployment, growth matters most because it also creates jobs; if inflation is high, price stability comes first. Growth should be sustainable.
+
+20. Discuss whether reducing unemployment is more important than reducing inflation.
+   For (why unemployment may matter more)
+   L1: Unemployment means lost output: the economy is inside its PPC.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: the unemployed, especially the long-term unemployed.
+   L3: Because the unemployed have low incomes, there is poverty and more social problems. With more people out of work, the government pays more benefits and gets less tax revenue. The longer people are out of work, the more skills they lose; consequently they find it harder to get work.
+   Against (why inflation may matter more)
+   L4: However, high inflation reduces the purchasing power of money and hurts savers and people on fixed incomes.
+   L4: On the other hand, inflation creates uncertainty, so firms invest less and there are fewer jobs later; exports also become less competitive, so the current account worsens.
+   L4: However, in the long run low, stable inflation helps growth and jobs, so cutting inflation can also help employment.
+   Conclusion: Overall, it depends on how high each one is (if unemployment is high and inflation low, cutting unemployment matters more; if inflation is high and unemployment low, cutting inflation matters more), how long it has lasted and who is affected.
+
+21. Define the term fiscal policy.
+   Fiscal policy is the use of government spending and taxation
+   - to influence aggregate demand / the level of economic activity
+   - to achieve the macroeconomic aims (growth, low unemployment, low inflation, balance of payments stability, redistribution)
+   - decided by the government, e.g. in the annual budget.
+   Avoid: changing interest rates is MONETARY policy, not fiscal.
+
+22. Define the term government budget.
+   - the government's plan of its spending and its revenue (mainly from taxes) for a period, usually one year
+   - budget deficit: government spending > government revenue
+   - budget surplus: government revenue > government spending
+   - balanced budget: government spending = government revenue.
+
+23. Define the term budget deficit.
+   - when government spending is greater than government revenue (mainly tax revenue)
+   - in a given period, usually one year
+   - the gap is financed by government borrowing (e.g. selling bonds).
+   Avoid: do not confuse it with a current account (trade) deficit or with the national debt.
+
+24. Explain the difference between a budget deficit and the national debt.
+   Point 1: budget deficit (a flow)
+   L1: A budget deficit is when government spending exceeds revenue in ONE year (a flow).
+   L3: Because the gap is borrowed, each year's deficit adds to the national debt, e.g. debt $500bn + deficit this year $40bn = debt $540bn.
+   Point 2: national debt (a stock)
+   L1: The national debt is the TOTAL amount the government owes, built up from past borrowing (a stock).
+   L3: Because interest must be paid on the national debt, a larger debt means more interest payments; therefore less is left for public services (opportunity cost). A budget surplus can be used to repay some of the debt.
+   Avoid: calling the national debt "the deficit".
+
+25. Calculate the budget balance.
+   Budget balance = government revenue - government spending
+   - negative answer -> budget deficit; positive -> budget surplus
+   - e.g. revenue $420bn, spending $470bn: 420 - 470 = -50 -> a budget deficit of $50bn
+   - as a % of GDP = deficit / GDP x 100 e.g. GDP $1000bn: 50 / 1000 x 100 = 5% of GDP
+   - show your working and the units ($bn).
+
+26. Calculate the average rate of tax.
+   Average rate of tax = tax paid / income x 100
+   - e.g. income $40,000, tax paid $6,000: 6,000 / 40,000 x 100 = 15%
+   - average rate rises as income rises -> progressive tax
+   - average rate falls as income rises -> regressive tax
+   - average rate the same at all incomes -> proportional tax
+   - marginal rate = tax paid on an extra $1 of income (e.g. 40% on income above $50,000).
+
+27. Explain two reasons for government spending.
+   Point 1: public goods and merit goods
+   L1: The government spends to provide public goods (defence, street lighting) and merit goods (education, healthcare).
+   L3: Because of the free rider problem, the private sector would not provide public goods, and merit goods would be under-consumed if left to the market; therefore government spending makes sure they are provided.
+   Point 2: infrastructure
+   L1: The government spends to build infrastructure (roads, ports, broadband).
+   L3: Because firms can then produce and transport goods more efficiently, productive capacity rises; as a result, there is economic growth.
+   Also: transfer payments (pensions, unemployment benefit) reduce poverty and redistribute income; spending raises aggregate demand in a recession, so fewer are unemployed; subsidies to firms or industries protect jobs.
+
+28. Explain two reasons why a government levies taxes.
+   Point 1: to raise revenue
+   L1: Taxes raise revenue to pay for government spending.
+   L3: Because public services and infrastructure are mostly free to use, they bring in little revenue; therefore the government must tax to pay for them and for benefits, and as a result it needs to borrow less.
+   Point 2: to discourage demerit goods
+   L1: Taxes discourage demerit goods and external costs, e.g. a tax on tobacco.
+   L3: Because the tax raises the price, the quantity demanded falls; consequently less of the harmful good is consumed.
+   Also: progressive taxes take a larger % of income from the rich, so income is redistributed; tariffs make imports dearer, which protects domestic industries and can reduce a current account deficit; taxes influence aggregate demand: raise them to reduce inflation, cut them to boost spending and jobs.
+
+29. Explain the difference between a direct tax and an indirect tax.
+   Point 1: direct tax
+   L1: A direct tax is a tax on income or wealth, e.g. income tax, corporation tax (on profits).
+   L3: It is paid directly to the government by the person or firm who earns the income; because rates can rise with income, direct taxes are often progressive.
+   Point 2: indirect tax
+   L1: An indirect tax is a tax on spending on goods and services, e.g. VAT / sales tax, excise duty on petrol and tobacco.
+   L3: It is collected from sellers, who pass some or all of it on to consumers as higher prices. Because the poor spend a larger share of their income, indirect taxes are often regressive.
+
+30. Explain the difference between a progressive tax and a regressive tax.
+   Point 1: progressive tax
+   L1: With a progressive tax, the PERCENTAGE of income paid in tax RISES as income rises, e.g. income tax with higher rates on higher income bands.
+   L3: For example, $10,000 income pays $1,000 (10%) and $100,000 income pays $30,000 (30%); therefore higher earners give up a larger share of their income.
+   Point 2: regressive tax
+   L1: With a regressive tax, the PERCENTAGE of income paid in tax FALLS as income rises, e.g. sales tax / VAT on necessities, fixed-amount taxes.
+   L3: For example, if both pay $1,000 a year in sales tax, that is 10% of a $10,000 income but only 1% of a $100,000 income; therefore the poor give up a larger share of their income.
+   Avoid: with a regressive tax the poor do not always pay more dollars - they pay a larger PERCENTAGE of their income.
+
+31. Define the term proportional tax.
+   - the same PERCENTAGE of income is paid in tax at all income levels (a flat-rate tax)
+   - e.g. 20% income tax: $10,000 income pays $2,000; $100,000 income pays $20,000
+   - the rich pay more dollars but the same percentage.
+
+32. Explain two principles of taxation.
+   Point 1: certainty
+   L1: Certainty: taxpayers know how much, when and how to pay.
+   L3: Because the rules are clear, people and firms can plan; therefore the tax is easier to pay and harder to evade.
+   Point 2: efficiency
+   L1: Efficiency: a tax should raise revenue without harming incentives to work, save and invest.
+   L3: Because incentives are kept, people keep working and firms keep investing; as a result, output is not reduced.
+   Also: equity (fair, based on ability to pay: higher earners pay more); convenience (easy to pay, at a convenient time and way, e.g. deducted from wages); economy (collection cost small compared with the revenue); flexibility (rates can be changed easily as economic conditions change).
+   Avoid: only naming the principle - for "explain" say why it matters.
+
+33. Explain the difference between expansionary and contractionary fiscal policy.
+   Point 1: expansionary fiscal policy
+   L1: Expansionary fiscal policy is an increase in government spending and/or a cut in taxes.
+   L3: Because the government and households spend more, aggregate demand rises; therefore it is used in a recession to raise growth and cut unemployment. It usually increases the budget deficit.
+   Point 2: contractionary fiscal policy
+   L1: Contractionary fiscal policy is a cut in government spending and/or a rise in taxes.
+   L3: Because the government and households spend less, aggregate demand falls; therefore it is used to reduce inflation or a current account deficit. It usually reduces the budget deficit (or creates a surplus).
+
+34. Analyse how expansionary fiscal policy can reduce unemployment.
+   Point 1: more government spending
+   L1: The government raises its spending (e.g. on roads, schools), which is a direct rise in aggregate demand.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: building firms and their workers.
+   L3: Because firms sell more, they increase output; since the demand for labour is derived demand, they employ more workers. Consequently cyclical (demand-deficient) unemployment falls, and newly employed workers spend their wages, so AD and jobs rise further.
+   Point 2: tax cuts
+   L1: The government cuts income tax, so households' disposable income rises, and/or cuts corporation tax, so firms' profit after tax rises.
+   L2: Use the case: compare two of its figures, e.g. consumer spending before and after the cut. Here: households, shops and firms that invest.
+   L3: Therefore households spend more, so consumption rises, and firms invest more; as a result, AD rises, firms need more workers and unemployment falls.
+   Also: spending on education and training can reduce structural unemployment in the long run.
+
+35. Analyse how a cut in income tax may affect economic growth.
+   Point 1: higher spending (short run)
+   L1: A cut in income tax raises households' disposable income.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: working households and the shops that sell to them.
+   L3: Therefore consumption rises, so aggregate demand rises; consequently firms sell more and increase output, so real GDP rises (short-run growth).
+   Point 2: incentives and capacity (long run)
+   L1: Higher take-home pay gives a stronger incentive to work.
+   L2: Use the case: compare two of its figures, e.g. investment or the labour force before and after. Here: workers and firms.
+   L3: Because people work more hours and more join the labour force, more labour and enterprise raise productive capacity (long-run growth). Higher sales and profits also lead firms to invest in capital goods; as a result, productive capacity rises further.
+   However, some extra income is saved or spent on imports, so AD and growth rise less; near full capacity the result is inflation instead. Tax revenue falls (bigger budget deficit); a cut in the top rate mainly helps the rich (more inequality).
+
+36. Analyse how contractionary fiscal policy can reduce inflation.
+   Point 1: higher taxes
+   L1: The government raises income tax, so disposable income falls; higher corporation tax lowers firms' profit after tax.
+   L2: Use the case: name the country and compare two of its figures, e.g. its inflation rate this year and last year. Here: households and firms, who spend less.
+   L3: Therefore consumption and investment fall, so AD falls (or rises more slowly); consequently there is less excess demand and demand-pull inflation falls.
+   Point 2: lower government spending
+   L1: The government cuts its spending, which is a direct fall in AD.
+   L2: Use the case: compare its government spending figures. Here: firms that sell to the government and their workers.
+   L3: Because demand is lower, firms find it harder to raise prices and there is less pressure on wages; as a result, the general price level rises more slowly.
+   Note: a rise in VAT / sales tax raises prices at first.
+   Avoid: lower inflation does not mean prices fall.
+
+37. Explain how a cut in corporation tax may affect firms.
+   Point 1: more profit to invest
+   L1: Corporation tax is a tax on firms' profits, so a cut means firms keep more profit after tax.
+   L3: Therefore they have more retained profit to finance investment (new machinery, research and development); consequently output, jobs and productive capacity may rise.
+   Point 2: incentive to expand
+   L1: A cut gives firms more incentive to expand.
+   L3: Because firms keep more of each extra dollar of profit, they expand, and the country attracts multinational firms (FDI); as a result, more output and jobs may be created. Firms may also pay higher dividends to shareholders or higher wages.
+   However, firms may simply save the extra profit, and the government loses tax revenue.
+
+38. Explain how a rise in income tax may affect the current account.
+   Point 1: fewer imports
+   L1: A rise in income tax lowers disposable income.
+   L3: Because households spend less, including on imports, import spending falls; therefore the current account deficit narrows (the current account improves).
+   Point 2: lower inflation
+   L1: Lower domestic demand means less inflation.
+   L3: Therefore exports become more price competitive; in addition, firms may sell more abroad as home demand falls. As a result, export revenue may rise.
+   However, weaker incentives to work could lower productivity, so exports may become less competitive in the long run.
+
+39. Explain two limitations of fiscal policy.
+   Point 1: time lags
+   L1: Fiscal policy has time lags.
+   L3: Because it takes time to spot the problem, pass the budget and for spending to affect the economy, the policy may act too late.
+   Point 2: crowding out
+   L1: Government borrowing may crowd out private investment.
+   L3: Because the government borrows more, interest rates rise; therefore private investment falls and, as a result, AD rises by less.
+   Also: a tax cut may be saved (low confidence) or spent on imports; higher taxes reduce incentives to work and invest and cause tax avoidance and evasion; deficits add to the national debt and interest payments; near full capacity extra AD causes inflation, not output; the government may misjudge the problem (imperfect information); tax rises and spending cuts are politically unpopular.
+
+40. Discuss whether a cut in income tax will reduce unemployment.
+   For (why it may work)
+   L1: A cut in income tax raises disposable income.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: low earners, and shops and services that sell to them.
+   L3: Therefore consumption and AD rise; consequently firms produce more, the derived demand for labour rises and cyclical unemployment falls. As a result of higher take-home pay, the gap between wages and benefits is bigger, so there is more incentive to take a job. Extra spending in shops and services creates jobs there.
+   Against (why it may not)
+   L4: However, it depends on spare capacity: with unemployed workers and idle factories, higher AD raises output and jobs, but near full employment it causes inflation instead.
+   L4: On the other hand, households may save the cut or repay debt (low confidence), or spend it on imports, creating jobs abroad; firms may also use existing staff and machines more fully, not hire.
+   L4: However, structural and frictional unemployment (wrong skills or location) is not cured by higher AD, and many unemployed pay little income tax, so they get little direct help. There are time lags, and lower tax revenue means a bigger budget deficit.
+   Conclusion: Overall, it depends on the type of unemployment, the size of the cut and who gets it (low earners spend more), consumer confidence and how much is spent on imports.
+
+41. Discuss whether an increase in government spending will increase economic growth.
+   For (why it may work)
+   L1: Government spending is part of AD, so AD rises.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: building firms and the workers they hire.
+   L3: Therefore firms raise output and real GDP rises; workers hired spend their wages, so AD rises further. Spending on infrastructure, education, healthcare and training raises productivity and productive capacity; as a result, there is long-run growth, and confidence and private investment may rise.
+   Against (why it may not)
+   L4: However, it depends on spare capacity: with idle workers and factories output rises, but at full capacity the result is inflation rather than more output.
+   L4: On the other hand, borrowing may raise interest rates and crowd out private investment; if financed by higher taxes, consumption falls; some extra income is spent on imports.
+   L4: However, there are time lags: infrastructure takes years to build, while in the short term the national debt and interest payments rise; spending may be wasted or go on transfer payments that do not add to capacity.
+   Conclusion: Overall, it depends on what the money is spent on (capital projects vs current spending), how it is financed, how much spare capacity there is and the time period.
+
+42. Discuss whether a government should raise taxes to reduce a budget deficit.
+   For (why it should)
+   L1: Higher taxes raise tax revenue, so the deficit is smaller and the government borrows less.
+   L2: Use the case: name the country and compare two of its figures, e.g. its budget deficit this year and last year. Here: taxpayers now, and future taxpayers who pay less interest.
+   L3: Therefore the national debt grows more slowly and less interest is paid; consequently more money is left for public services in future. Less crowding out means lower interest rates and more investment, and lenders and investors keep their confidence. Taxes on demerit goods also cut harmful consumption.
+   Against (why it should not)
+   L4: However, in a recession lower disposable income cuts consumption and AD, so growth slows and unemployment rises; then tax revenue may fall and benefit spending rise, so the deficit may not fall much.
+   L4: On the other hand, higher taxes reduce incentives to work and invest, cause tax avoidance and may drive firms abroad; higher indirect taxes are regressive and hurt the poor most.
+   L4: However, there are alternatives: cut wasteful spending, or wait for growth to raise tax revenue.
+   Conclusion: Overall, it depends on the state of the economy (boom or recession), the size of the deficit and debt, which taxes are raised and whether spending cuts are possible.
+
+43. Define the term national debt.
+   - the total amount of money the government owes
+   - built up from past budget deficits (accumulated borrowing)
+   - it is a stock; the budget deficit is a flow (one year)
+   Avoid: calling the national debt "the deficit".
+
+44. Define the term progressive tax.
+   - a tax that takes a larger PERCENTAGE of income as income rises
+   - e.g. income tax with higher rates for higher tax bands
+   - it reduces income inequality
+   Avoid: "the rich pay more tax" - they pay a higher percentage.
+
+45. Define the term regressive tax.
+   - a tax that takes a larger PERCENTAGE of income from people on lower incomes
+   - e.g. most indirect taxes such as VAT or excise duty on cigarettes
+   - the same tax on a good is a bigger share of a small income
+   Avoid: saying the poor pay more dollars - it is a higher percentage.
+
+46. Identify two fiscal policy measures.
+   - a change in income tax (direct tax) rates
+   - a change in indirect taxes, e.g. VAT
+   - a change in government spending, e.g. on infrastructure or education
+   - a change in transfer payments, e.g. unemployment benefits or pensions
+
+47. Define the term monetary policy.
+   Monetary policy is the use of changes in the money supply, interest rates and the foreign exchange rate
+   - to influence aggregate demand / the economy
+   - to achieve the macroeconomic aims, especially low and stable inflation
+   - usually carried out by the central bank.
+   Avoid: taxes and government spending are FISCAL policy.
+
+48. Identify two monetary policy measures.
+   - changing the rate of interest (the central bank's base rate)
+   - changing the money supply (e.g. quantitative easing)
+   - changing / influencing the foreign exchange rate (central bank buys or sells the currency).
+
+49. Explain the difference between fiscal policy and monetary policy.
+   Point 1: fiscal policy
+   L1: Fiscal policy is changes in government spending and taxation, decided by the government, e.g. in the annual budget.
+   L3: Because it changes government spending and tax revenue, fiscal policy changes the budget deficit; for example, a cut in income tax is fiscal policy and usually increases the deficit.
+   Point 2: monetary policy
+   L1: Monetary policy is changes in interest rates, the money supply and the exchange rate, usually carried out by the central bank.
+   L3: For example, a cut in interest rates makes borrowing cheaper; therefore spending and AD rise, but the budget deficit does not change directly.
+   Also: both are used to influence aggregate demand and achieve the macroeconomic aims.
+   Avoid: saying interest rates are fiscal policy - they are MONETARY policy.
+
+50. Explain the role of the central bank in monetary policy.
+   Point 1: setting interest rates
+   L1: The central bank sets the main rate of interest (base rate / policy rate) and reviews it regularly, using forecasts of inflation.
+   L3: Because commercial banks' loan and savings rates follow the base rate, a change in it changes the cost of borrowing and the reward for saving; therefore the central bank can influence spending and inflation.
+   Point 2: inflation target
+   L1: It usually aims for an inflation target (e.g. 2%), often set by the government, and it is often independent of the government.
+   L3: Because it is independent, people trust it to keep inflation near the target; as a result, expected inflation stays low.
+   Also: it influences the money supply (e.g. quantitative easing) and may buy or sell currency to influence the exchange rate.
+   Avoid: say the central bank (not the government) changes interest rates, unless the question says otherwise.
+
+51. Explain the difference between expansionary and contractionary monetary policy.
+   Point 1: expansionary (loose)
+   L1: Expansionary monetary policy means cutting interest rates, increasing the money supply (e.g. QE) or lowering the exchange rate.
+   L3: Because borrowing becomes cheaper and spending rises, aggregate demand rises; therefore it is used in a recession to raise growth and reduce unemployment.
+   Point 2: contractionary (tight)
+   L1: Contractionary monetary policy means raising interest rates, slowing the growth of the money supply or raising the exchange rate.
+   L3: Because borrowing becomes dearer and saving more rewarding, aggregate demand falls; therefore it is used to reduce inflation.
+
+52. Define the term quantitative easing.
+   - the central bank creates new money (electronically)
+   - and uses it to buy financial assets, mainly government bonds, from banks and other financial institutions
+   - increases the money supply; banks have more to lend
+   - lowers long-term interest rates
+   -> encourages borrowing and spending -> AD rises
+   - used when interest rates are already close to zero.
+
+53. Analyse how a cut in interest rates can increase economic growth.
+   Point 1: consumption
+   L1: The central bank cuts its rate, so banks cut loan rates and borrowing is cheaper.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: households with loans and mortgages pay less.
+   L3: Therefore households borrow more for cars, houses and consumer durables; lower mortgage repayments give more disposable income, and saving is less rewarding, so consumption rises. Consequently AD rises, firms increase output and real GDP rises (short-run growth).
+   Point 2: investment and exports
+   L1: Firms get cheaper finance, so more investment projects are profitable and investment rises.
+   L2: Use the case: compare two of its figures, e.g. investment or exports this year and last year. Here: firms that borrow, and exporters.
+   L3: Because more capital goods are bought, productive capacity rises (long-run growth). Lower rates also make hot money leave, so the currency depreciates; as a result, exports are cheaper abroad, imports dearer, and net exports rise, so AD and real GDP rise.
+   However, near full capacity the result may be inflation.
+
+54. Analyse how a rise in interest rates can reduce inflation.
+   Point 1: less spending at home
+   L1: The central bank raises its rate, so banks raise loan rates and borrowing is dearer.
+   L2: Use the case: name the country and compare two of its figures, e.g. its inflation rate this year and last year. Here: households with loans and mortgages pay more.
+   L3: Therefore fewer loans are taken for cars, houses and durables; higher mortgage repayments leave less disposable income and saving is more rewarding, so consumption falls. Firms' finance costs more, so investment falls. Consequently AD falls, there is less excess demand, firms cannot raise prices as easily and demand-pull inflation falls.
+   Point 2: the exchange rate
+   L1: Hot money flows in, so the currency appreciates.
+   L2: Use the case: compare its exchange rate or export figures. Here: exporters, and firms that buy imported raw materials.
+   L3: Because exports are dearer, fewer are sold, so AD falls; imports are cheaper, so imported goods and raw materials cost less; as a result, there is less cost-push pressure and the general price level rises more slowly.
+   Avoid: lower inflation does not mean prices fall.
+
+55. Explain how a rise in interest rates may affect households.
+   Point 1: borrowers
+   L1: Borrowers pay more on mortgages and loans with variable rates.
+   L3: Therefore they have less disposable income and spend less; borrowing for cars, houses and holidays is also dearer, so households borrow less.
+   Point 2: savers
+   L1: Savers get a higher reward for saving.
+   L3: Because they earn more interest income (e.g. pensioners), they may save more.
+   Also: house prices may fall, so households feel less wealthy; imports may be cheaper if the currency appreciates; there is a risk of job losses as firms' sales fall.
+
+56. Explain how a cut in interest rates may affect firms.
+   Point 1: investment and costs
+   L1: A cut makes it cheaper for firms to borrow.
+   L3: Because more projects are profitable, investment in capital goods rises; lower interest payments on existing loans also cut costs, so profits rise.
+   Point 2: sales
+   L1: Lower interest rates mean consumers borrow and spend more.
+   L3: Therefore firms' sales and profits rise; as a result, firms may expand and employ more workers.
+   Also: the currency may depreciate, so exporters are more price competitive, but imported raw materials become dearer, which raises costs.
+
+57. Explain how a change in interest rates may affect the exchange rate.
+   Point 1: a rise in interest rates
+   L1: A rise in interest rates gives a higher return on saving in that country.
+   L3: Therefore foreign savers move money in (hot money inflows) and buy the currency; as a result, demand for the currency rises and it appreciates, so exports are dearer and imports cheaper.
+   Point 2: a cut in interest rates
+   L1: A cut in interest rates gives a lower return on saving there.
+   L3: Because money moves abroad for a higher return, the currency is sold; consequently the supply of the currency rises and it depreciates, so exports are cheaper and imports dearer.
+   Avoid: getting the direction wrong - a higher interest rate makes the currency APPRECIATE.
+
+58. Analyse how a rise in interest rates may affect the current account.
+   Point 1: may improve
+   L1: Higher interest rates make borrowing dearer, so consumers spend less.
+   L2: Use the case: name the country and compare two of its figures, e.g. its current account balance this year and last year. Here: households, who buy fewer goods, including imports.
+   L3: Therefore fewer imports are bought; lower inflation may also make exports more price competitive later. As a result, the current account may improve.
+   Point 2: may worsen
+   L1: Hot money flows in, so the currency appreciates.
+   L2: Use the case: compare its export and import figures. Here: exporters, who lose sales abroad.
+   L3: Because exports are dearer in foreign currency, fewer are sold, and imports are cheaper in domestic currency, so more are bought; consequently export revenue falls, import spending rises and the current account worsens (if demand is price elastic).
+   Overall: it depends on which effect is bigger: the fall in spending on imports or the effect of the appreciation.
+
+59. Explain why a cut in interest rates may increase inflation.
+   Point 1: demand-pull inflation
+   L1: A cut makes borrowing cheaper and saving less rewarding.
+   L3: Therefore consumption and investment rise, so AD rises; if AD rises faster than output (near full capacity), there is demand-pull inflation. More bank lending also makes the money supply grow faster.
+   Point 2: cost-push inflation
+   L1: The currency depreciates, so imports become dearer.
+   L3: Because imported raw materials cost more, firms' costs rise; consequently there is cost-push inflation and the general price level rises faster.
+
+60. Explain how an increase in the money supply may cause inflation.
+   Point 1: more lending and spending
+   L1: The money supply is the total amount of money (notes, coins and bank deposits) in the economy.
+   L3: With more money, banks lend more and interest rates tend to fall; therefore households and firms spend more and AD rises.
+   Point 2: too much money chasing too few goods
+   L1: Near full capacity, output cannot rise as fast as spending.
+   L3: Therefore there is "too much money chasing too few goods"; as a result, there is demand-pull inflation: the general price level rises.
+
+61. Explain two limitations of monetary policy.
+   Point 1: time lags
+   L1: Changes in interest rates can take 18-24 months to have their full effect.
+   L3: Because the full effect comes so late, the central bank must act on forecasts; consequently the policy may work too late if conditions change.
+   Point 2: low confidence
+   L1: In a recession confidence may be low.
+   L3: Because households and firms fear the future, they may not borrow and spend even if interest rates are low; consequently AD does not rise much. Banks may also be unwilling to lend (fear of bad debts).
+   Also: rates near zero leave little room to cut further; fixed-rate loans and mortgages do not change; a rise causes appreciation, so exports are less competitive and jobs are lost; cost-push inflation (e.g. oil prices) is not cured by higher rates; it cannot target regions or groups.
+
+62. Explain why a cut in interest rates may not increase consumer spending.
+   Point 1: low confidence and debt
+   L1: Confidence may be low, e.g. people fear unemployment.
+   L3: Therefore households save rather than spend; households with large debts may repay debt instead.
+   Point 2: fixed rates and lending
+   L1: Many mortgages have fixed rates, and banks may refuse to lend or set strict conditions.
+   L3: Because repayments do not fall and loans are hard to get, households may not be able to borrow and spend more. Savers (e.g. pensioners) get less interest income; consequently they may spend less.
+   Also: the cut may be too small, or rates are already low; time lags: the effect takes many months.
+
+63. Discuss whether a cut in interest rates will reduce unemployment.
+   For (why it may work)
+   L1: A cut makes borrowing cheaper and saving less rewarding.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: households with mortgages, firms that borrow, and exporters.
+   L3: Therefore consumption rises (e.g. cars, houses on credit), lower mortgage repayments raise disposable income and firms invest more; the currency depreciates, so exports are cheaper. Consequently AD rises, firms produce more, the derived demand for labour rises and cyclical unemployment falls.
+   Against (why it may not)
+   L4: However, it depends on spare capacity: with idle workers and factories, higher AD raises output and jobs, but near full employment it causes inflation instead, and depreciation raises import costs.
+   L4: On the other hand, with low confidence people save and firms do not invest; banks may be unwilling to lend; the cut may be small or rates already near zero; time lags are 18-24 months.
+   L4: However, structural and frictional unemployment (wrong skills or location) is not caused by low AD, and firms may use existing staff and machines more fully, not hire.
+   Conclusion: Overall, it depends on the type of unemployment, the size of the cut, confidence and banks' willingness to lend. It works best on cyclical unemployment, with other policies.
+
+64. Discuss whether a rise in interest rates is the best way to reduce inflation.
+   For (why it may be best)
+   L1: A rise in interest rates makes borrowing dearer and saving more rewarding.
+   L2: Use the case: name the country and compare two of its figures, e.g. its inflation rate this year and last year. Here: borrowers, such as households with mortgages.
+   L3: Therefore consumption and investment fall, so AD falls and there is less demand-pull inflation; appreciation makes imports and raw materials cheaper. The central bank meets regularly and can change rates quickly, and an independent one is credible, so expected inflation falls; the budget deficit is not directly changed.
+   Against (why it may not be)
+   L4: However, it depends on the cause: higher rates do not tackle cost-push inflation (e.g. oil prices) and raise firms' interest costs.
+   L4: On the other hand, lower AD means slower growth and more unemployment; appreciation makes exports dearer, so the current account worsens; borrowers are hurt and lower investment means less future capacity; time lags are 18-24 months.
+   L4: However, there are alternatives: higher taxes or lower government spending, or supply-side policies that raise capacity in the long term.
+   Conclusion: Overall, it depends on the cause of inflation (demand-pull or cost-push), how high rates already are, household debt and how much lower growth the economy can accept.
+
+65. Discuss whether monetary policy is more effective than fiscal policy.
+   For (why monetary may be more effective)
+   L1: The central bank can change interest rates quickly, in small steps.
+   L2: Use the case: name the country and compare two of its figures, e.g. its interest rate and inflation rate this year and last year. Here: borrowers and savers across the economy.
+   L3: Because the central bank is independent of politics, it is more credible. One rate change affects borrowing, saving, investment and the exchange rate at the same time; therefore AD changes. It also has no direct effect on the budget deficit or national debt.
+   Against (why fiscal may be more effective)
+   L4: However, government spending raises AD directly; it does not depend on people choosing to borrow. In a deep recession with low confidence or rates near zero, rate cuts may not work.
+   L4: On the other hand, fiscal policy can target groups, regions and industries, redistribute income, and raise capacity through spending on education and infrastructure.
+   L4: However, fiscal policy is not always better, because it has its own limits: time lags, crowding out, national debt and unpopular tax rises.
+   Conclusion: Overall, it depends on the problem (high inflation: monetary is often used first; deep recession: fiscal), on confidence, the level of interest rates and the debt. They work best together.
+
+66. Define the term supply-side policy.
+   Supply-side policies are government policies that aim to increase the productive capacity (total supply) of an economy.
+   - by increasing the quantity and/or quality of resources (factors of production)
+   - and by improving the efficiency of markets, e.g. the labour market
+   - firms become more efficient and more competitive
+   - the PPC shifts outwards; they work mainly in the long run
+   Avoid: saying they raise spending (AD) - they raise the economy's ABILITY to produce.
+
+67. Identify two supply-side policy measures.
+   Any two of:
+   - spending on education and training
+   - improving healthcare
+   - labour market reforms (e.g. reducing trade union power, reforming benefits)
+   - cutting direct taxes (income tax, corporation tax)
+   - deregulation (removing rules that restrict competition)
+   - privatisation
+   - improving infrastructure (roads, ports, power supply, broadband)
+   - subsidies/grants for investment and research and development (R&D)
+   Avoid: interest rate changes - they are monetary policy, not supply-side policy.
+
+68. Explain how education and training can increase productive capacity.
+   Point 1
+   L1: Education and training improve workers' skills and knowledge, so the quality of labour rises.
+   L3: Because workers are more skilled, labour productivity rises (more output per worker per hour). Therefore the same number of workers can produce more goods and services. As a result, productive capacity increases and the PPC shifts outwards.
+   Point 2
+   L1: A skilled workforce may attract investment, including by multinational companies.
+   L3: Because firms can find the skilled workers they need, they are more willing to invest in new factories and machinery. Therefore the capital stock grows. Consequently, productive capacity increases further.
+   Also: Training makes workers more occupationally mobile, so they can fill vacancies; therefore structural unemployment falls and more workers produce output.
+   Also: Lower costs per unit make firms more internationally competitive.
+
+69. Explain how improving healthcare can increase productive capacity.
+   Point 1
+   L1: Better healthcare means healthier workers, who take fewer days off sick.
+   L3: Because healthier workers work more hours and have more energy and better concentration, the quantity and quality of labour rise. Therefore more output can be produced. As a result, productive capacity increases and the PPC shifts outwards.
+   Point 2
+   L1: Better healthcare means people live longer, and fewer leave the labour force through illness or disability.
+   L3: Because people can work for more years, the labour force grows. Therefore more workers are available to produce goods and services. Consequently, productive capacity increases, so output can rise (economic growth).
+
+70. Explain how a cut in income tax may increase the supply of labour.
+   Point 1
+   L1: A cut in income tax means workers keep more of each $ they earn, so take-home pay rises.
+   L3: Because each hour of work now pays more, working becomes more rewarding compared with leisure. Therefore existing workers may work longer hours or do overtime. As a result, the supply of labour (hours worked) increases.
+   Point 2
+   L1: A cut in income tax makes working more rewarding compared with living on benefits.
+   L3: Because people are better off in work, more people may join the labour force, e.g. by moving from benefits into jobs. Therefore the number of people willing to work rises. Consequently, the supply of labour increases.
+   Also: Workers may train for promotion as the reward is higher, and entrepreneurs keep more of their income, so more people may start firms.
+   Also: It may attract skilled workers from abroad and reduce emigration (brain drain).
+   Avoid: assuming everyone works more - some may work fewer hours for the same income.
+
+71. Explain how a cut in corporation tax may increase investment.
+   Point 1
+   L1: Corporation tax is a tax on firms' profits, so a cut means firms keep more profit after tax.
+   L3: Because firms have more retained profit, they can use it to finance investment in capital goods. Therefore spending on machinery and equipment may rise. As a result, the capital stock and productive capacity increase.
+   Point 2
+   L1: A cut in corporation tax raises the return on investment after tax.
+   L3: Because new projects earn more profit after tax, firms have a greater incentive to invest, and the country becomes more attractive to multinational companies (FDI). Therefore investment rises. Consequently, new capital, which often brings new technology, raises productivity.
+
+72. Explain how privatisation could increase efficiency.
+   Point 1
+   L1: Privatisation is the transfer of firms from the public sector to the private sector, where owners are driven by the profit motive.
+   L3: Because lower costs mean higher profits, private owners have an incentive to cut costs and avoid waste, and shareholders put pressure on managers to perform well. Therefore less is wasted. As a result, efficiency increases.
+   Point 2
+   L1: Private firms can raise finance by selling shares, and decisions are made on business grounds, with less political interference.
+   L3: Because they can raise funds and decide on business grounds, they can invest in new capital. Therefore productivity rises. Consequently, the firm becomes more efficient.
+   Also: If competition increases, firms must improve quality and lower prices to keep their customers.
+   However, if a state monopoly just becomes a private monopoly, efficiency may not rise.
+
+73. Explain how deregulation could increase total supply.
+   Point 1
+   L1: Deregulation is the removal of rules and restrictions on firms and markets.
+   L3: Because firms spend less time and money following rules (less red tape), their costs of production fall. Therefore firms can produce more. As a result, total supply increases, and lower costs may lead to lower prices for consumers.
+   Point 2
+   L1: Deregulation removes barriers to entry, so new firms can enter markets.
+   L3: Because there is more competition, firms are pushed to be more efficient and to innovate. Therefore output, quality and productivity rise. Consequently, total supply increases.
+
+74. Explain how labour market reforms could reduce unemployment.
+   Point 1
+   L1: Reducing trade union power leads to lower wage demands and fewer strikes.
+   L3: Because labour costs fall, firms can afford to employ more workers. Therefore employment rises. As a result, unemployment falls.
+   Point 2
+   L1: Reducing unemployment benefits, or linking them to job search, increases the incentive for the unemployed to search for and accept jobs.
+   L3: Because staying on benefits is less attractive, people search harder and accept jobs sooner. Therefore job searches are shorter. Consequently, frictional unemployment falls.
+   Also: Cutting (or not raising) the minimum wage makes it cheaper to employ young and unskilled workers, so firms are willing to employ more of them.
+   Also: More flexible contracts make firms more willing to hire.
+   However, these reforms may lower some workers' pay and increase inequality.
+
+75. Explain how improving infrastructure can increase productive capacity.
+   Point 1
+   L1: Infrastructure includes roads, railways, ports, power supply and broadband; better transport cuts journey times and transport costs for firms.
+   L3: Because firms' costs of production fall, and reliable power and internet mean less lost production, firms can increase output. Therefore productivity rises. As a result, productive capacity increases.
+   Point 2
+   L1: Better infrastructure attracts investment, including from multinational companies.
+   L3: Because firms can move goods and run factories at lower cost, they are more willing to invest. Therefore capital and productivity rise. Consequently, productive capacity increases and the PPC shifts outwards.
+   Also: Workers can travel further to jobs, so geographical mobility improves.
+
+76. Explain how subsidies for investment and R&D can increase total supply.
+   Point 1
+   L1: Subsidies and grants reduce the cost of investment for firms.
+   L3: Because capital goods cost firms less, they buy more machinery and equipment. Therefore the capital stock grows. As a result, productive capacity increases and the economy can grow.
+   Point 2
+   L1: Subsidies for research and development (R&D) reduce its cost, so firms do more R&D.
+   L3: Because R&D leads to new technology and new methods of production, firms get more output from the same resources. Therefore productivity rises. As a result, productive capacity and total supply increase.
+   Also: New and better products also improve non-price competitiveness.
+   However, R&D results are uncertain and can take years (useful in a discuss).
+
+77. Analyse how supply-side policies can reduce unemployment.
+   Point 1
+   L1: Education and retraining give workers the skills that firms need.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: workers from declining industries and firms with unfilled vacancies.
+   L3: Because workers become more occupationally mobile, the skills mismatch falls. Therefore they can move into jobs in growing industries. As a result, structural unemployment falls.
+   Point 2
+   L1: Lower corporation tax and investment subsidies encourage firms to invest and expand.
+   L2: Case again: compare another of its figures, e.g. how investment changed. Here: firms and job seekers.
+   L3: Because labour is a derived demand, firms that expand hire more workers. Lower costs also make firms more competitive, so their sales and exports rise. Consequently, firms need more workers to produce the extra output, and unemployment falls further.
+   Also: Better job information and reformed benefits shorten job searches, so frictional unemployment falls.
+   Also: Help with relocation or housing improves geographical mobility.
+
+78. Analyse how supply-side policies can reduce inflation.
+   Point 1
+   L1: Supply-side policies raise productivity, e.g. through training and new technology.
+   L2: Use the case: name the country and compare two of its figures, e.g. "inflation fell from ...% to ...%". Here: firms facing rising costs and consumers paying higher prices.
+   L3: Because each worker produces more, the cost of production per unit falls. Therefore cost-push pressure is reduced, so firms need not raise prices. As a result, inflation falls.
+   Point 2
+   L1: Supply-side policies increase productive capacity (total supply).
+   L2: Case again: compare another of its figures, e.g. how real GDP changed. Here: households, whose real incomes fall when prices rise.
+   L3: Because capacity is higher, output can rise to meet higher demand without shortages. Therefore demand-pull inflation is reduced. Consequently, the economy can grow without inflation, and stable prices keep exports price competitive.
+   Also: Deregulation and privatisation increase competition, so firms must keep prices low to keep their customers.
+
+79. Analyse how supply-side policies can improve the current account.
+   Point 1
+   L1: Supply-side policies raise productivity and lower costs of production.
+   L2: Use the case: name the country and compare two of its figures, e.g. "the current account deficit fell from $...bn to $...bn". Here: exporters and firms competing with imports.
+   L3: Because costs are lower, domestic firms can charge lower prices. Therefore exports become more price competitive abroad, so export revenue rises, and domestic goods become cheaper than imports, so spending on imports falls. As a result, a current account deficit is reduced.
+   Point 2
+   L1: R&D and training improve product quality and design.
+   L2: Case again: compare another of its figures, e.g. how exports changed. Here: exporters and their workers.
+   L3: Because products are better, non-price competitiveness improves. Therefore demand for exports rises. Consequently, export revenue rises and a current account deficit falls.
+   However, higher incomes from growth may increase spending on imports.
+
+80. Analyse how supply-side policies can increase economic growth.
+   Point 1
+   L1: Supply-side policies increase the quantity and quality of resources, e.g. training raises the quality of labour, and lower tax on profits and investment grants add capital goods.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: workers who gain skills and firms that invest.
+   L3: Because labour productivity rises and there is more capital, the productive capacity of the economy increases. Therefore the PPC shifts outwards. As a result, there is potential economic growth.
+   Point 2
+   L1: Infrastructure and R&D bring new technology and lower costs, so firms become more efficient and competitive.
+   L2: Case again: compare another of its figures, e.g. how exports changed. Here: firms selling at home and abroad.
+   L3: Because firms are more competitive, they sell more at home and abroad. Therefore they produce more output. Consequently, real GDP rises: actual economic growth.
+   Also: Growth can last without inflation because capacity rises with demand.
+
+81. Explain two disadvantages of supply-side policies.
+   Point 1
+   L1: Supply-side policies have a long time lag, e.g. education takes years to raise skills.
+   L3: Because the benefits take years to appear, they do not help quickly in a recession. Therefore other policies are needed for short-term problems such as cyclical unemployment.
+   Point 2
+   L1: Supply-side policies are costly: training, healthcare and infrastructure are expensive.
+   L3: Because the government must pay for them, there is an opportunity cost: the money could be used elsewhere. Therefore taxes may have to rise or the government may have to borrow more.
+   Also: Tax cuts for high earners and benefit cuts may widen the gap between rich and poor (inequality).
+   Also: Results are uncertain: workers may not work more after tax cuts, R&D may fail, and if demand (AD) is low the extra capacity may stay unused.
+   Also: Deregulation may reduce protection for workers, consumers and the environment.
+
+82. Discuss whether or not supply-side policies are the best way to reduce unemployment.
+   For (why they may be best)
+   L1: Training raises workers' skills and occupational mobility.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: workers whose skills do not match the jobs available.
+   L3: Because workers can fill vacancies in growing industries, the skills mismatch falls. Therefore structural unemployment falls. As a result, jobs grow without causing inflation, because productive capacity rises too.
+   Also: Job information and benefit reform cut frictional unemployment; lower costs make firms competitive, so output and jobs rise in the long run.
+   Against (why they may not be)
+   L4: However, supply-side policy is slow: in the short term training costs money (opportunity cost, higher taxes or borrowing), but the extra capacity comes only in the long term, so it gives little help when unemployment is rising now.
+   L4: On the other hand, it depends on the cause: cyclical unemployment is caused by too little AD, so more capacity adds no jobs; expansionary fiscal or monetary policy works faster.
+   L4: However, cuts to benefits and union power may increase poverty and inequality, and results are uncertain, e.g. firms may buy machines instead of hiring.
+   Conclusion: Overall, it depends on the type of unemployment: supply-side policy for structural and frictional, demand-side policy for cyclical; often a mix is best.
+
+83. Discuss whether or not a cut in income tax will increase economic growth.
+   For (why it might)
+   L1: A cut in income tax raises disposable income and increases the incentive to work.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: workers, households and entrepreneurs.
+   L3: Because households have more to spend, consumer spending rises. Therefore AD rises, so firms produce more if there is spare capacity. As a result, real GDP rises.
+   L3: Because work pays more, people work more hours, more people join the labour force and entrepreneurs start more new firms. Therefore more output is produced.
+   Also: It may attract skilled workers from abroad.
+   Against (why it might not)
+   L4: However, it depends on spare capacity: near full capacity, the extra demand raises prices (inflation) rather than output.
+   L4: On the other hand, the extra income may be saved or spent on imports, so AD rises little, and some workers reach their target income with fewer hours, so they work less.
+   L4: However, lower tax revenue may mean more government borrowing or cuts in spending on education and infrastructure, which could slow long-term growth; and high earners benefit most, so inequality may rise.
+   Conclusion: Overall, the effect on growth depends on the size of the cut, how workers respond, whether there is spare capacity and how the lost tax revenue is replaced.
+
+84. Discuss whether or not more spending on education will increase economic growth.
+   For (why it might)
+   L1: Education spending improves skills and knowledge, so labour productivity rises.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: future workers and their employers.
+   L3: Because each worker produces more, productive capacity rises. Therefore the PPC shifts outwards. As a result, there is long-run economic growth.
+   L3: Because workers become more occupationally mobile, structural unemployment falls. Therefore more people are in work, so output rises.
+   Also: Skilled labour attracts multinationals and encourages innovation; positive externalities benefit the rest of society; the spending itself (teachers, buildings) adds to AD in the short run.
+   Against (why it might not)
+   L4: However, in the short term it must be paid for by higher taxes or borrowing and has an opportunity cost (less for healthcare or infrastructure), but higher productivity comes only in the long term, because students take years to join the labour force.
+   L4: On the other hand, courses may not match the skills firms need, and educated workers may emigrate (brain drain), so productivity rises less.
+   L4: However, extra capacity only raises output if there is enough AD.
+   Conclusion: Overall, it depends on the quality and type of education and how it is financed; it is likely to raise growth in the long run, not quickly.
+
+85. Define the term economic growth.
+   Economic growth is an increase in real GDP (the output of goods and services) of an economy over time.
+   - measured as the percentage change in real GDP, usually per year
+   - it can also mean an increase in productive capacity (potential growth)
+   - real = adjusted for inflation
+   Avoid: "an increase in GDP" or "more money" - say REAL GDP / output.
+
+86. Define the term gross domestic product (GDP).
+   GDP is the total value of all goods and services produced in a country in a given period of time (usually a year).
+   - "domestic": produced within the country's borders
+   - it measures the size of an economy's output
+   - growth is measured by the change in real GDP
+   Avoid: GDP is not the money a government has or the total of all sales.
+
+87. Explain the difference between nominal GDP and real GDP.
+   Point 1
+   L1: Nominal (money) GDP is measured at current prices.
+   L3: Because it uses current prices, nominal GDP can rise just because prices rise, with no more output. Therefore it is not a good measure of economic growth.
+   Point 2
+   L1: Real GDP is adjusted for inflation (measured at constant prices).
+   L3: Because the effect of price changes is removed, real GDP rises only if the quantity of output rises. Therefore real GDP is used to measure economic growth.
+   Also: For example, if nominal GDP rises by 5% and inflation is 3%, real GDP rises by about 2%.
+
+88. Calculate the percentage change in real GDP.
+   Growth rate = (new real GDP - old real GDP) / old real GDP x 100
+   Example: real GDP rose from $400bn to $418bn.
+   - change = 418 - 400 = $18bn
+   - 18 / 400 x 100 = 4.5%
+   - real GDP grew by 4.5% (rate of economic growth = 4.5%)
+   If real GDP then fell from $418bn to $410bn:
+   - (410 - 418) / 418 x 100 = -1.9% (negative economic growth)
+   Avoid: dividing by the NEW value - always divide by the earlier year.
+
+89. Calculate real GDP using a price index.
+   Real GDP = nominal GDP x (base year price index / current price index)
+   Example: nominal GDP = $550bn, price index = 110 (base year = 100)
+   - real GDP = 550 x 100 / 110 = $500bn
+   - prices are 10% higher than in the base year
+   - so in base-year prices, output is worth only $500bn
+   Quick check: real growth = nominal growth - inflation (approximately)
+   - e.g. nominal GDP +7%, inflation 3% -> real GDP grew by about 4%.
+
+90. Define the term recession.
+   A recession is a period of negative economic growth: real GDP falls for at least two consecutive quarters (six months).
+   - output, incomes and spending fall
+   - unemployment usually rises (cyclical unemployment)
+   Avoid: slower growth is NOT a recession - real GDP must actually fall.
+
+91. Describe the phases of the business cycle.
+   - boom: real GDP grows fast, unemployment is low, inflation rises
+   - recession (downturn): real GDP falls, unemployment rises
+   - slump (trough): output at its lowest, high unemployment, low inflation
+   - recovery (upturn): real GDP starts to rise again, unemployment falls
+   - the cycle repeats around the long-run trend rate of growth
+   - governments use fiscal and monetary policy to smooth the cycle.
+
+92. Explain two causes of a recession.
+   Point 1
+   L1: A rise in interest rates makes borrowing more expensive.
+   L3: Because loans cost more, consumer spending and investment fall. Therefore AD falls. As a result, firms cut output, so real GDP falls.
+   Point 2
+   L1: A fall in consumer or business confidence makes people save more and firms invest less.
+   L3: Because households and firms spend less, AD falls. Therefore firms sell less and cut output. Consequently, real GDP falls.
+   Also: A recession in trading partners reduces demand for exports, and cuts in government spending or higher taxes reduce AD.
+   Also: A supply shock, e.g. a big rise in oil prices or a natural disaster, raises firms' costs, so they cut output.
+
+93. Explain two causes of economic growth.
+   Point 1
+   L1: More investment in capital goods means more machines and factories.
+   L3: Because firms have more capital to work with, they can produce more. Therefore productive capacity rises. As a result, real GDP can increase.
+   Point 2
+   L1: New technology makes production more efficient.
+   L3: Because workers can produce more with new technology, productivity rises. Therefore more output is made from the same resources. Consequently, real GDP increases.
+   Also: Better education and training raise the quality of labour, so output per worker rises.
+   Also: A larger labour force (e.g. immigration, more women working) or the discovery of natural resources (e.g. oil or minerals) also raise output.
+   Also: A rise in AD (e.g. more exports) when there is spare capacity means firms use unemployed resources, so real GDP rises.
+
+94. Explain how investment can increase economic growth.
+   Point 1
+   L1: Investment is spending by firms on capital goods (machinery, buildings), and it is part of aggregate demand.
+   L3: Because investment adds to AD, firms making capital goods raise output and hire workers. Therefore real GDP rises.
+   Point 2
+   L1: Investment increases the amount of capital in the economy.
+   L3: Because there is more capital, often with the latest technology, labour productivity rises and productive capacity increases. Therefore the PPC shifts outwards. As a result, growth can continue in the long run.
+
+95. Explain the difference between actual and potential economic growth.
+   Point 1
+   L1: Actual growth is an increase in real GDP (the output actually produced).
+   L3: For example, when AD rises while there is spare capacity, firms bring unused (unemployed) resources into use. Therefore output rises towards the PPC.
+   Point 2
+   L1: Potential growth is an increase in productive capacity, caused by more or better resources, e.g. investment, technology, training.
+   L3: Actual growth cannot continue without potential growth, because once all resources are used, more AD causes inflation instead of more output.
+
+96. Explain, using a PPC diagram, how economic growth can be shown.
+   Diagram: the axes show quantities of two goods, e.g. capital goods and consumer goods.
+   Point 1 (actual growth)
+   L1: A point inside the PPC shows that resources are unemployed or used inefficiently.
+   L3: Because unemployed resources are brought into use, e.g. unemployed workers get jobs, more output comes from existing resources. Therefore the economy moves from inside towards (or onto) the PPC: actual growth.
+   Point 2 (potential growth)
+   L1: An outward shift of the whole PPC shows potential growth (more productive capacity).
+   L3: Because there are more or better resources, e.g. investment, technology, training, productive capacity rises. Therefore the economy can now produce more of both goods.
+   Avoid: a movement ALONG the PPC is a change in what is produced, not growth.
+
+97. Explain why an economy's PPC may shift inwards.
+   Point 1
+   L1: Natural disasters or war destroy capital (factories, roads) and land.
+   L3: Because fewer resources are left, the economy cannot produce as much as before. Therefore productive capacity falls. As a result, the PPC shifts inwards.
+   Point 2
+   L1: Emigration, a falling working-age population or illness (e.g. a pandemic) reduce the quantity and quality of labour.
+   L3: Because there are fewer or less productive workers, productive capacity falls. Therefore the economy can produce less of both goods, so the PPC shifts inwards.
+   Also: Non-renewable resources run out (resource depletion), and with too little investment worn-out capital is not replaced.
+   Avoid: a fall in AD moves the economy INSIDE the PPC; it does not shift it.
+
+98. Explain two benefits of economic growth.
+   Point 1
+   L1: Economic growth raises real incomes.
+   L3: Because real incomes rise, people can buy more goods and services. Therefore living standards rise. As a result, poverty may fall.
+   Point 2
+   L1: Economic growth creates more jobs.
+   L3: Because firms need more workers to produce more output, they hire more. Therefore unemployment falls. As a result, the government spends less on unemployment benefits.
+   Also: Tax revenue rises without higher tax rates (more income, spending and profit), so the government can spend more on education, healthcare and infrastructure.
+   Also: Higher profits encourage firms to invest more, which leads to further growth.
+
+99. Explain two costs of economic growth.
+   Point 1
+   L1: More production and transport cause air and water pollution and climate change.
+   L3: Because pollution is a negative externality, it harms the health and quality of life of third parties. Therefore living standards may rise less than real GDP suggests.
+   Point 2
+   L1: Growth uses up non-renewable resources such as oil and minerals.
+   L3: Because these resources cannot be replaced, less is left for the future. Therefore growth may not be sustainable.
+   Also: The benefits may go mainly to the rich or to some regions, so inequality may rise.
+   Also: If AD grows faster than productive capacity, prices rise (inflation).
+   Also: There is an opportunity cost: more capital goods now means fewer consumer goods now. Growth can also bring stress, longer hours and structural unemployment as industries change.
+
+100. Analyse how economic growth may reduce unemployment.
+   Point 1
+   L1: Economic growth means real GDP (output) rises, and labour is a derived demand.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: workers who lost their jobs when demand was low.
+   L3: Because firms need more workers to produce more output, they hire more. Therefore unemployment falls, especially cyclical unemployment, which is caused by too little demand. As a result, newly employed workers earn and spend more, so AD rises further and firms hire more.
+   Point 2
+   L1: Economic growth raises government tax revenue.
+   L2: Case again: compare another of its figures, e.g. how real GDP changed. Here: the long-term unemployed and the government.
+   L3: Because the government collects more tax, it can fund more training. Therefore unemployed workers gain the skills firms need. As a result, structural unemployment falls too.
+   Also: Higher profits encourage firms to invest and expand, creating more jobs.
+
+101. Analyse the possible consequences of a recession for an economy.
+   Point 1
+   L1: In a recession real GDP falls, so firms sell less and cut output.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment rose from ...% to ...%". Here: workers who lose their jobs and firms that close.
+   L3: Because firms need fewer workers, they make workers redundant, so cyclical unemployment rises. Therefore incomes and consumer spending fall. As a result, AD falls further, profits fall and some firms close down.
+   Point 2
+   L1: In a recession tax revenue falls and spending on benefits rises.
+   L2: Case again: compare another of its figures, e.g. how the budget deficit changed. Here: the government and taxpayers.
+   L3: Because the government collects less and pays out more, the budget deficit may increase. Therefore the government may have to borrow more.
+   Also: Lower profits mean less investment, so future productive capacity is lower.
+   Also: Lower demand reduces inflation (risk of deflation), and less spending on imports may improve the current account.
+   Also: Living standards fall and poverty may rise.
+
+102. Explain two policies a government could use to increase economic growth.
+   Point 1
+   L1: The government can use fiscal policy to cut taxes or raise government spending.
+   L3: Because households have more disposable income and the government spends more, AD increases. Therefore firms sell more and produce more. As a result, real GDP rises.
+   Point 2
+   L1: The government can use supply-side policies such as education, training, infrastructure and deregulation.
+   L3: Because these improve the quality of resources and the efficiency of markets, productive capacity increases. Therefore the PPC shifts outwards. As a result, growth can last in the long run.
+   Also: Monetary policy can lower interest rates or increase the money supply, so consumers and firms borrow and spend more and AD rises.
+   Also: Investment subsidies or lower corporation tax lead to more capital and new technology.
+
+103. Discuss whether or not economic growth always benefits an economy.
+   For (why it benefits)
+   L1: Economic growth raises real incomes, so people can buy more goods and services.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP growth rose from ...% to ...%". Here: households, workers and the government.
+   L3: Because firms produce more, they need more workers. Therefore unemployment falls. As a result, incomes and living standards rise, and poverty may fall.
+   L3: Because incomes and profits rise, tax revenue rises. Therefore the government can spend more on health, education and infrastructure, and less on benefits.
+   Also: Firms earn more profit and invest more.
+   Against (why it may not)
+   L4: However, it depends on the type of growth: more production causes pollution, congestion and climate change (negative externalities) and uses up non-renewable resources, so growth may not be sustainable in the long term.
+   L4: On the other hand, the benefits may go to a few, so inequality may rise; declining industries leave structural unemployment; longer hours and stress may lower quality of life.
+   L4: However, if growth is too fast, it causes inflation, and more spending on imports may cause a current account deficit.
+   Conclusion: Overall, whether growth benefits an economy depends on the cause and speed of growth, how its benefits are shared and its effect on the environment; sustainable growth helps most.
+
+104. Discuss whether or not investment is the most important cause of economic growth.
+   For (why it might be)
+   L1: Investment is spending by firms on capital goods, so it raises both AD and the capital stock.
+   L2: Use the case: name the country and compare two of its figures, e.g. "investment rose from ...% to ...% of GDP". Here: firms and the workers who use the new machines.
+   L3: Because firms buy capital goods, AD rises. Therefore output rises in the short run. As a result of the larger capital stock, productive capacity also rises and the PPC shifts outwards.
+   L3: Because new capital brings new technology, and workers need machines and tools to be productive, labour productivity rises. Therefore more output is produced per worker.
+   Against (why it might not be)
+   L4: However, it depends on spare capacity: in a recession, more consumer spending, exports or government spending can raise real GDP by using spare capacity, without new investment.
+   L4: On the other hand, workers need skills to use new capital, so education and training matter too; new technology, a larger labour force or new resources also cause growth.
+   L4: However, in the short term investment has an opportunity cost (fewer consumer goods now) and time lags, and investment in the wrong industries may not raise output.
+   Conclusion: Overall, it depends on the country: investment matters most where capital is scarce, but it works best together with education and technology.
+
+105. Define the term unemployment.
+   Unemployment is when people of working age who are willing and able to work, and are actively seeking work, do not have a job.
+   - willing and able to work
+   - actively looking for work
+   - but without a job
+   Avoid: "people without a job" - retired people and students not seeking work are NOT unemployed.
+
+106. Define the term labour force.
+   The labour force is the number of people of working age who are willing and able to work: the employed plus the unemployed.
+   - also called the working population / workforce
+   - it does not include students, retired people or others not seeking work
+   Avoid: the labour force is not the whole population, and not only people in work.
+
+107. Calculate the unemployment rate.
+   Unemployment rate = number unemployed / labour force x 100
+   - labour force = employed + unemployed
+   Example: 28.5 million employed, 1.5 million unemployed
+   - labour force = 28.5 + 1.5 = 30 million
+   - rate = 1.5 / 30 x 100 = 5%
+   Avoid: dividing by the number employed (1.5 / 28.5 = 5.3%) or by the whole population.
+
+108. Calculate the number of people unemployed.
+   Number unemployed = unemployment rate / 100 x labour force
+   Example: labour force 40 million, unemployment rate 6%
+   - unemployed = 6 / 100 x 40 million = 2.4 million
+   - employed = 40 - 2.4 = 37.6 million
+   If the rate falls to 5% (same labour force):
+   - unemployed = 5 / 100 x 40 = 2 million, so 400,000 fewer
+   Avoid: 6% -> 5% is a fall of 1 percentage point, not a fall of 1%.
+
+109. Explain two methods of measuring unemployment.
+   Point 1
+   L1: The claimant count is the number of people claiming unemployment benefits.
+   L3: Because the data comes from benefit records, it is quick and cheap to collect. But it misses unemployed people who cannot or do not claim, and it changes whenever the benefit rules change. Therefore it may not show the true level of unemployment.
+   Point 2
+   L1: The labour force survey (ILO measure) asks a sample of households questions: a person is unemployed if they have no job, looked for work in the last 4 weeks and can start within 2 weeks.
+   L3: Because it uses an international standard, unemployment can be compared between countries. But it is expensive and slow, and because only a sample is asked, it may contain errors.
+
+110. Explain why official unemployment figures may be inaccurate.
+   Point 1
+   L1: Some unemployed people do not claim benefits, e.g. young people, or those with a working partner who are not eligible.
+   L3: Because the claimant count only counts people who claim, these people are missed. Therefore the claimant count understates unemployment.
+   Point 2
+   L1: Discouraged workers stop looking for work, and part-time workers who want full-time work count as employed (underemployment).
+   L3: Because neither group is counted as unemployed, the figures hide people who want work or more work. Therefore the figures understate how much labour is unused.
+   Also: Some claimants work in the informal (hidden) economy, so the claimant count may overstate unemployment.
+   Also: People on training schemes may not be counted; surveys use samples, so may contain errors, and people may answer wrongly.
+
+111. Describe how the pattern of employment changes as an economy develops.
+   - from the primary sector (farming, mining) to the secondary (manufacturing)
+   - then to the tertiary sector (services): most jobs in developed economies
+   - more formal jobs (registered, taxed) and fewer informal jobs
+   - more women in paid employment
+   - more part-time, flexible and self-employed work
+   - the shares of public and private sector jobs change (e.g. privatisation)
+   - reasons: higher incomes raise demand for services
+   - machines replace farm and factory workers
+   - manufacturing moves to countries with lower costs.
+
+112. Explain two reasons why more women have joined the labour force.
+   Point 1
+   L1: Women have better education and qualifications than in the past.
+   L3: Because more women are able to get good jobs, working is more rewarding. Therefore more women choose paid work. As a result, more women join the labour force.
+   Point 2
+   L1: The tertiary sector has grown, with more part-time and flexible jobs.
+   L3: Because these jobs are easier to combine with family life, more women are able to work. Therefore more women take paid jobs, so the female labour force grows.
+   Also: Laws against discrimination and for equal pay make working more rewarding.
+   Also: Social attitudes towards women working have changed, more childcare is available and families are smaller; labour-saving household appliances free up time, and rising living costs mean households need a second income.
+
+113. Define the term frictional unemployment.
+   Frictional unemployment is temporary unemployment of workers who are between jobs, searching for a new one.
+   - it is usually short term
+   - caused by a lack of information about vacancies / time taken to search
+   - it exists even when the economy is doing well
+   - (seasonal unemployment is sometimes treated as a type of frictional).
+
+114. Define the term structural unemployment.
+   Structural unemployment is unemployment caused by a change in the structure of an economy, e.g. the long-term decline of an industry.
+   - e.g. due to falling demand, cheaper imports or new technology
+   - workers' skills (or location) do not match the jobs available
+   - caused by occupational and geographical immobility of labour
+   - often long term and concentrated in certain regions
+   Avoid: confusing it with cyclical unemployment, which is caused by a fall in AD.
+
+115. Define the term cyclical unemployment.
+   Cyclical (demand-deficient) unemployment is unemployment caused by a lack of aggregate demand, e.g. in a recession.
+   - in a downturn of the business cycle, spending falls
+   - firms sell less, cut output and make workers redundant
+   - it affects many industries at the same time
+   - it falls when the economy recovers.
+
+116. Explain the difference between seasonal and technological unemployment.
+   Point 1
+   L1: Seasonal unemployment occurs when demand for labour falls at certain times of the year, e.g. in tourism, farming, construction, or ski resorts in summer.
+   L3: Because demand for labour returns when the season changes, it is temporary, but it comes back every year. Therefore it can be reduced by encouraging year-round industries, e.g. off-season tourism.
+   Point 2
+   L1: Technological unemployment occurs when workers are replaced by machines and new technology, e.g. automation, robots, self-service checkouts, online shopping.
+   L3: Because the old jobs do not come back and workers may lack the skills for the new jobs, it can be long term. It is a type of structural unemployment (a skills mismatch), so the policy is retraining in the skills needed to use new technology.
+
+117. Explain two causes of unemployment.
+   Point 1
+   L1: A fall in AD, e.g. in a recession, causes cyclical unemployment.
+   L3: Because households and firms spend less, firms sell less. Therefore they cut output. As a result, they need fewer workers and cut jobs.
+   Point 2
+   L1: The decline of an industry, e.g. due to cheaper imports or changing tastes, causes structural unemployment.
+   L3: Because demand for the industry's products falls, firms close and workers lose their jobs. Therefore they must find work in other industries, but they often lack the skills for the new jobs. Consequently, they stay unemployed, often for a long time.
+   Also: New technology replaces workers (technological); workers take time to find a new job because of a lack of information (frictional); demand changes with the seasons, e.g. tourism (seasonal).
+   Also: A minimum wage above the equilibrium wage may reduce the number of workers firms want to employ.
+
+118. Explain two consequences of unemployment for the unemployed.
+   Point 1
+   L1: The unemployed lose income and must live on benefits (or nothing).
+   L3: Because their income falls, they can afford fewer goods and services, so their living standards fall. Therefore they may fall into poverty and debt.
+   Point 2
+   L1: The longer people are unemployed, the more their skills become out of date (deskilling).
+   L3: Because their skills fall behind, firms are less willing to hire them. Therefore it becomes harder to find a job. Consequently, they may become long-term unemployed.
+   Also: Unemployment can cause stress, depression, health problems and lower self-esteem, and lead to family break-up and social exclusion.
+   However, they may have time to retrain or search for a better-matched job.
+
+119. Explain two effects of high unemployment on a government.
+   Point 1
+   L1: High unemployment lowers tax revenue (less income tax because there are no wages, and less tax on spending) and raises spending on unemployment benefits.
+   L3: Because the government collects less and pays out more, the budget deficit increases and it must borrow more. Therefore it may have to raise taxes or cut other spending. As a result, there is an opportunity cost: money spent on benefits is not spent on schools or hospitals.
+   Point 2
+   L1: High unemployment leads to social problems such as crime and ill health.
+   L3: Because of these problems, the government must spend more on policing and healthcare. Therefore government spending rises further.
+   Also: The government fails a macroeconomic aim (low unemployment) and may lose popularity.
+
+120. Analyse the consequences of high unemployment for an economy.
+   Point 1
+   L1: High unemployment means lost output: with unemployed resources the economy produces inside its PPC.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment rose from ...% to ...%". Here: unemployed workers and the firms that sell to them.
+   L3: Because unemployed people have less income, consumer spending falls. Therefore firms' sales and profits fall, so they cut investment and jobs further. As a result, real GDP stays lower than it could be: an opportunity cost.
+   Point 2
+   L1: The long-term unemployed lose skills (deskilling).
+   L2: Case again: compare another of its figures, e.g. how long-term unemployment changed. Here: the long-term unemployed and future employers.
+   L3: Because their skills become out of date, the quality of labour falls. Therefore productive capacity falls. As a result, the economy's future output is lower.
+   Also: Lower tax revenue and higher benefit spending make the budget deficit rise.
+   Also: There are social costs such as crime and poor health, and skilled workers may emigrate.
+   However, firms find it easier to recruit and wage pressure falls, so inflation may be lower.
+
+121. Explain how a government could reduce frictional unemployment.
+   Point 1
+   L1: The government can give better information about vacancies, e.g. job centres and job websites.
+   L3: Because workers are matched to jobs faster, less time is spent searching. Therefore frictional unemployment falls.
+   Point 2
+   L1: The government can reduce unemployment benefits or limit how long they are paid.
+   L3: Because staying unemployed becomes less attractive, the unemployed have a greater incentive to search harder and accept a job sooner. Therefore job searches are shorter. As a result, frictional unemployment falls.
+   Also: Cutting income tax for low-paid workers makes working pay more than benefits.
+   However, lower benefits can cause hardship, and some frictional unemployment will always exist.
+
+122. Explain how a government could reduce structural unemployment.
+   Point 1
+   L1: Retraining and education schemes give workers the skills for new jobs.
+   L3: Because occupational mobility improves, workers can move into growing industries. Therefore the skills mismatch falls. As a result, structural unemployment falls.
+   Point 2
+   L1: Regional policy gives subsidies or tax breaks to firms in high-unemployment areas.
+   L3: Because these lower firms' costs there, more firms set up in those areas, bringing the jobs to the workers. Therefore more local workers find jobs. As a result, structural unemployment in those regions falls.
+   Also: Relocation grants and cheaper housing help workers move to the jobs, improving geographical mobility.
+   However, training is costly and slow, and firms may leave when subsidies end.
+
+123. Analyse how a government could reduce cyclical unemployment.
+   Point 1
+   L1: Cyclical unemployment is caused by too little AD, so the government can use expansionary fiscal policy: more government spending, e.g. on infrastructure, or tax cuts.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: workers laid off in the downturn and firms with falling sales.
+   L3: Because government spending creates jobs directly, and lower income tax and corporation tax leave households and firms more to spend, consumption and investment rise, so AD rises. Therefore firms sell more and raise output. As a result, they need more workers (derived demand), so cyclical unemployment falls.
+   Point 2
+   L1: Expansionary monetary policy means lowering interest rates.
+   L2: Case again: compare another of its figures, e.g. how the interest rate changed. Here: households and firms that borrow.
+   L3: Because borrowing is cheaper, consumers spend more and firms invest more. Therefore AD rises, so firms sell more and need more workers. Consequently, employment rises and cyclical unemployment falls.
+   However, it depends on spare capacity: near full capacity, more AD causes inflation; time lags and the cost also limit these policies.
+
+124. Discuss whether or not economic growth will always reduce unemployment.
+   For (why it might)
+   L1: Economic growth means more output, and labour is a derived demand.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: workers who lost their jobs when demand was low.
+   L3: Because firms need more workers to produce more, they hire more. Therefore cyclical unemployment falls. As a result, workers spend their wages, so AD rises and more jobs are created.
+   Also: More tax revenue can fund training, so structural unemployment falls.
+   Against (why it might not)
+   L4: However, it depends on the cause of growth: if growth comes from new technology and machines, the same workers produce more (higher productivity), so few new jobs are created.
+   L4: On the other hand, it depends on the type of unemployment: unemployed workers may lack the right skills or live in the wrong region, so structural unemployment may remain; frictional and seasonal unemployment remain too.
+   L4: However, new jobs may go to migrants or people newly joining the labour force, and much of the extra spending may go on imports, creating jobs abroad.
+   Conclusion: Overall, whether growth reduces unemployment depends on the cause of growth and the type of unemployment: it reduces cyclical unemployment most, but structural unemployment may stay without retraining.
+
+125. Discuss whether or not a government should increase its spending to reduce unemployment.
+   For (why it should)
+   L1: Government spending is part of AD, so more government spending raises AD.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: unemployed workers and firms that win government contracts.
+   L3: Because firms sell more, and infrastructure projects create jobs directly (e.g. construction), firms hire more workers. Therefore cyclical unemployment falls, especially in a recession. As a result, the government later spends less on benefits and receives more tax revenue.
+   L3: Because spending on education and training improves skills, workers can move into new jobs. Therefore structural unemployment falls in the long run.
+   Against (why it should not)
+   L4: However, it depends on spare capacity: near full employment, more AD causes demand-pull inflation rather than more jobs.
+   L4: On the other hand, it depends on the type of unemployment: it does not help frictional unemployment, help for structural unemployment is slow, and projects take time to start (time lags).
+   L4: However, it needs higher taxes or more borrowing, and borrowing increases government debt; the money has an opportunity cost; and some extra spending goes on imports, creating jobs abroad.
+   Conclusion: Overall, it depends on the type of unemployment, spare capacity, how it is financed and the level of debt; it is most useful in a recession.
+
+126. Discuss whether or not unemployment is always harmful to an economy.
+   For (why it is harmful)
+   L1: Unemployment means lost output: the economy produces inside its PPC.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: unemployed workers, their families and the government.
+   L3: Because the unemployed have lower incomes, poverty rises and living standards fall. Therefore spending falls, so firms sell less and their profits and investment fall.
+   L3: Because tax revenue falls and benefit spending rises, the budget deficit increases.
+   Also: The unemployed lose skills (deskilling), and there are social costs such as crime and ill health.
+   Against (why it may not always be harmful)
+   L4: However, it depends on the type and length of unemployment: some frictional unemployment is normal because workers search for better jobs, and better-matched workers can be more productive in the long run.
+   L4: On the other hand, unemployment makes it easier for firms to recruit, so wages rise more slowly; therefore inflation stays low and exports stay competitive.
+   L4: However, unemployed workers may use the time to retrain.
+   Conclusion: Overall, the harm depends on the type and length of unemployment: short-term frictional unemployment does little harm, but long-term structural or cyclical unemployment is harmful.
+
+127. Define the term inflation.
+   Inflation is a sustained rise in the general price level in an economy over a period of time.
+   - "general" = the average price of goods and services, not the price of one product
+   - "sustained" = continuing over time (usually measured over a year), not a one-off rise
+   - it is measured by the % change in a consumer prices index (CPI)
+   - the purchasing power (value) of money falls: $1 buys less than before
+   Avoid: "when prices go up" or "the price of a good rises" - say SUSTAINED rise in the GENERAL price level.
+
+128. Define the term deflation.
+   Deflation is a sustained fall in the general price level in an economy over a period of time.
+   - the rate of inflation is negative, e.g. -1% (the CPI is lower than a year ago)
+   - the purchasing power of money rises: $1 buys more than before
+   Avoid: confusing it with disinflation - deflation means prices are actually FALLING.
+
+129. What is the difference between deflation and disinflation?
+   - deflation: the general price level FALLS; the inflation rate is below zero (e.g. -2%)
+   - disinflation: the RATE of inflation falls but stays above zero (e.g. 6% -> 3%)
+   - with disinflation prices are still RISING, only more slowly
+   - example: inflation 5% then 2% = disinflation; inflation 2% then -1% = deflation
+   - why students confuse them: "inflation fell" sounds like "prices fell", but it means the rate at which prices rise fell
+   Avoid: writing "prices fell" when the question says "the rate of inflation fell".
+
+130. The rate of inflation fell from 6% to 2%. What happened to the general price level?
+   - the general price level continued to RISE, but more slowly
+   - in year 1 prices rose by 6%, in year 2 by a further 2%
+   - e.g. a basket costing $100 -> $106 -> $108.12
+   - this is disinflation, not deflation
+   - prices fall only if the rate of inflation is negative
+   Avoid: choosing the option "prices fell" in Paper 1.
+
+131. What is meant by a consumer prices index (CPI)?
+   A consumer prices index is a weighted price index that measures changes in the average prices of a basket of goods and services bought by a typical household.
+   - it is compared with a base year, when the index = 100
+   - e.g. CPI 112 = prices on average 12% higher than in the base year
+   - the % change in the CPI from one year to the next = the rate of inflation
+   Avoid: calling it "the price of a basket" - it is an index number, not a price in $.
+
+132. Explain how a consumer prices index is calculated.
+   Point 1
+   L1: A household expenditure survey finds what typical households buy and how much they spend on each item.
+   L3: Because the CPI must reflect this spending, a basket of goods and services is chosen (e.g. food, transport, housing). Therefore each item is given a weight equal to its share of household spending (e.g. food 30 out of 100), because a 10% rise in the price of food affects households more than a 10% rise in the price of matches.
+   Point 2
+   L1: A base year is chosen and its index is set at 100; the prices of the items are then collected regularly from many shops and regions.
+   L3: A price index is worked out for each item (current price / base-year price x 100). Each item's index is then multiplied by its weight, and the results are added and divided by the total of the weights. As a result the CPI is a weighted average, and the % change in the CPI from one year to the next is the rate of inflation.
+
+133. Calculate the weighted price index using the information in the table.
+   Example: base year = 100. Weights and this year's price index:
+   Food: weight 40, index 110
+   Transport: weight 30, index 120
+   Housing: weight 20, index 105
+   Other: weight 10, index 100
+   - multiply each index by its weight: 40x110=4400, 30x120=3600, 20x105=2100, 10x100=1000
+   - add: 4400+3600+2100+1000 = 11100
+   - divide by the total of the weights (40+30+20+10 = 100): 11100/100 = 111
+   - weighted price index = 111: prices on average 11% higher than in the base year
+   Without weights: (110+120+105+100)/4 = 108.75 - wrong, it ignores how much is spent on each item.
+   Avoid: forgetting to divide by the total of the weights.
+
+134. Calculate the rate of inflation from the consumer prices index figures.
+   Formula: rate of inflation = (new CPI - old CPI) / old CPI x 100
+   Example: CPI 2024 = 125, CPI 2025 = 130
+   - change = 130 - 125 = 5 index points
+   - 5 / 125 x 100 = 4%
+   - rate of inflation in 2025 = 4%
+   Deflation example: CPI falls from 120 to 117.6: -2.4 / 120 x 100 = -2% (prices fell by 2%)
+   From the base year: CPI 108 (base year = 100) = prices 8% higher than in the base year
+   From the cost of the basket: $200 in the base year, $230 now: 230 / 200 x 100 = index 115
+   Avoid: giving the change in index points (5) as the % (5%) - divide by the OLD index.
+
+135. Calculate the percentage change in real wages.
+   Real value = nominal (money) value adjusted for inflation.
+   If % changes are given (usual exam method): real % change = nominal % change - inflation %
+   - e.g. money wages +6%, inflation 4%: real wages rose by about 6 - 4 = 2%
+   - e.g. money wages +3%, inflation 5%: real wages FELL by about 2%
+   If index numbers are given: real value = money value x 100 / CPI
+   - e.g. wage $400 -> $424, CPI 100 -> 104: real wage = 424 x 100 / 104 = $407.69
+   - real change = (407.69 - 400) / 400 x 100 = 1.9% (about 2%)
+   Same idea: real GDP growth = nominal GDP growth - inflation, e.g. 7% - 3% = about 4%.
+   Avoid: saying living standards rose just because the money wage rose.
+
+136. Explain two limitations of using a consumer prices index to measure inflation.
+   Point 1
+   L1: The basket and weights may be out of date.
+   L3: Spending patterns change faster than the basket and weights are revised, therefore some items get too much weight and others too little. As a result the CPI may not show the true rate of inflation.
+   Point 2
+   L1: The CPI is based on a "typical" household.
+   L3: Pensioners, students or large families spend their income differently, therefore the prices that matter to them change at a different rate. Consequently their own rate of inflation differs from the CPI.
+   Other points: changes in quality are ignored (a price rise for a better product, e.g. a phone, counts as inflation); new products take time to be included; consumers switch to cheaper substitutes when prices rise, which a fixed basket ignores; prices differ between regions and shops, and survey data may be inaccurate (sampling errors); some costs may be left out, e.g. house prices or mortgage interest.
+
+137. Explain the difference between demand-pull inflation and cost-push inflation.
+   Point 1
+   L1: Demand-pull inflation is caused by aggregate demand (total spending) rising faster than the economy's output / productive capacity, e.g. when lower interest rates or tax cuts increase consumer spending.
+   L3: Because firms cannot raise output fast enough to meet the extra demand ("too much money chasing too few goods"), they raise prices. Therefore it is most likely when the economy is near full employment, with little spare capacity.
+   Point 2
+   L1: Cost-push inflation is caused by rises in the costs of production, e.g. higher wages, higher raw material or oil prices, dearer imports or higher indirect taxes.
+   L3: Because their costs rise, firms raise prices to protect their profit margins. Consequently output may fall at the same time, so prices AND unemployment can rise together.
+   Avoid: "demand-pull = demand rises" alone - say AD rises FASTER THAN OUTPUT.
+
+138. Explain two causes of demand-pull inflation.
+   Point 1
+   L1: Lower interest rates can cause demand-pull inflation.
+   L3: Because borrowing is cheaper and saving is less rewarding, consumers and firms spend more on credit. Therefore aggregate demand (AD) rises, and if output cannot rise as fast as AD (the economy is near full capacity), firms raise prices.
+   Point 2
+   L1: Cuts in income tax can cause demand-pull inflation.
+   L3: Because households have higher disposable income, consumer spending rises. As a result AD rises, and if it rises faster than output, the general price level rises.
+   Other points: higher government spending, e.g. on infrastructure, raises AD directly; higher demand for exports (e.g. a trading partner's economy grows) raises net exports; rising consumer and business confidence means more spending and investment; an increase in the money supply / bank lending.
+   Avoid: listing causes without linking them to AD rising faster than output.
+
+139. Explain two causes of cost-push inflation.
+   Point 1
+   L1: Higher wages not matched by higher productivity (e.g. trade unions win large pay rises) can cause cost-push inflation.
+   L3: Because labour cost per unit of output rises, firms' costs of production increase. Therefore firms raise prices to protect their profit margins, and the general price level rises.
+   Point 2
+   L1: Higher prices of raw materials and energy, e.g. oil, gas and metals, can cause cost-push inflation.
+   L3: Because these are inputs for many firms, costs of production rise, therefore firms raise prices to keep their profit margins. As a result a wage-price spiral may follow: workers demand higher wages to match higher prices, which raises costs and prices again.
+   Other points: higher import prices, e.g. after a depreciation of the currency; higher indirect taxes (e.g. VAT, excise duty) or lower subsidies; supply shocks, e.g. bad harvest, war, natural disaster.
+   Avoid: saying firms raise prices "to make more profit" - they raise prices because their COSTS rose.
+
+140. Analyse how a depreciation of a country's currency can cause inflation.
+   Point 1
+   L1: A depreciation means each unit of the currency buys less foreign currency, so imports cost more in the domestic currency.
+   L2: Use the case: name the country and compare two of its figures, e.g. "inflation rose from 2.1% to 4.5% after the currency fell". Here: firms that import raw materials, components and energy.
+   L3: Because imported inputs are dearer, firms' costs of production rise, therefore they raise prices to protect profit margins. Imported consumer goods (food, fuel) also cost more, directly raising the CPI. Consequently there is cost-push inflation.
+   Point 2
+   L1: A depreciation makes exports cheaper in foreign currencies.
+   L2: Use the case again: compare two figures, e.g. "exports rose from $40 bn to $46 bn". Here: exporters gain orders, and domestic producers win customers back from imports.
+   L3: Because demand for exports rises and consumers switch from dearer imports to domestic goods, net exports and aggregate demand rise. Therefore, if output cannot keep up, prices rise. As a result workers may demand higher wages to match higher prices, causing a wage-price spiral.
+   Avoid: stopping at "imports are dearer" - finish the chain to the general price level.
+
+141. Explain how inflation affects savers and borrowers.
+   Point 1
+   L1: Inflation reduces the real value (purchasing power) of savings.
+   L3: If inflation is higher than the interest rate on savings, the real interest rate is negative, e.g. 2% interest - 5% inflation = -3%. Therefore savers lose, and as a result people may save less and spend more now.
+   Point 2
+   L1: Inflation reduces the real value of debt: the sum borrowed is worth less when it is repaid.
+   L3: Because wages usually rise with prices, repayments become easier; therefore borrowers gain if the interest rate is fixed and below inflation.
+   However, the central bank may raise interest rates to fight inflation, so loan repayments may rise.
+   Avoid: saying savers always lose - only if inflation is above the interest rate they receive.
+
+142. Explain how inflation can affect consumers, workers and people on fixed incomes.
+   Point 1
+   L1: Inflation reduces consumers' purchasing power: each $ buys fewer goods and services.
+   L3: Unless incomes rise as fast as prices, real income falls, therefore consumers can afford less. As a result they may buy now before prices rise, or switch to cheaper brands.
+   Point 2
+   L1: If workers' money wages rise more slowly than prices, their real wages fall.
+   L3: Therefore workers and trade unions demand higher wages, which can cause a wage-price spiral. Workers with strong bargaining power (or index-linked pay) keep up, whereas low-paid, non-union workers lose. High inflation can also reduce exports and, as a result, lead to job losses.
+   Point 3
+   L1: People on fixed incomes (pensioners, students on fixed grants, people on benefits) have a money income that does not rise while prices rise.
+   L3: Therefore their real income and standard of living fall, and consequently they may fall into relative poverty. They lose less if pensions and benefits are index-linked (raised in line with the CPI).
+   Avoid: "people can't afford anything" - say real income / purchasing power falls.
+
+143. Analyse the effects of inflation on firms.
+   Point 1
+   L1: Inflation creates uncertainty: firms cannot predict future costs and prices.
+   L2: Use the case: name the country and compare two of its figures, e.g. "inflation rose from 2.1% to 4.5%". Here: firms planning to invest in new machinery or factories.
+   L3: Because future costs and profits are hard to predict, firms postpone investment. Therefore less capital is added, and consequently productive capacity and growth are lower later.
+   Point 2
+   L1: If domestic inflation is higher than abroad, the firm's products become less price competitive.
+   L2: Use the case again: compare its inflation with a trading partner's. Here: exporters and firms competing with imports.
+   L3: Because foreign buyers switch to cheaper rivals, exporters lose sales. As a result revenue and profits fall, so firms may cut output and jobs.
+   Other points: menu costs of changing price lists, menus, labels and websites; rising wage and raw material costs cut profit margins if prices cannot rise as fast; frequent pay negotiations and possible strikes; higher interest rates to fight inflation make loans dearer and reduce demand.
+   However, with mild inflation revenue rises and, if costs lag behind, profits may rise; the real value of firms' debts also falls, helping firms that borrowed to invest.
+   Avoid: a list of effects - for 6 marks develop 2 full chains (cause, effect on the firm, result).
+
+144. Analyse how a high rate of inflation can affect a country's balance of payments.
+   Point 1
+   L1: If inflation is higher than in trading partners, domestic goods become relatively more expensive.
+   L2: Use the case: name the country and compare its inflation with its trading partners', e.g. "inflation was 6% compared with 2% in its main trading partners". Here: exporters lose foreign customers.
+   L3: Because exports become less price competitive abroad, foreign demand for exports falls. Therefore export revenue falls, and as a result firms may cut output and jobs, so unemployment rises.
+   Point 2
+   L1: Imports become relatively cheaper than domestic goods.
+   L2: Use the case again: compare two figures, e.g. "imports rose from $30 bn to $35 bn". Here: domestic firms lose sales to foreign producers.
+   L3: Because consumers switch to the relatively cheaper imports, spending on imports rises while export revenue falls; therefore the trade in goods and services balance worsens. Consequently the current account moves towards a deficit (or a larger deficit). Demand for the currency may also fall, causing a depreciation, which makes imports dearer and can add to inflation.
+   However, the size of the effect depends on PED for exports and imports and on non-price factors (quality, brand).
+   Avoid: "inflation makes exports expensive" without comparing with OTHER countries' inflation.
+
+145. Discuss whether inflation is always harmful for an economy.
+   For (why it may be harmful)
+   L1: Real incomes fall for people whose incomes rise more slowly than prices (e.g. fixed incomes); savers lose if inflation is above the interest rate.
+   L2: Use the case: name the country and compare two of its figures, e.g. "inflation rose from 2.1% to 4.5%". Here: pensioners, savers and low-paid workers.
+   L3: Because of menu costs and uncertainty, firms postpone investment, therefore growth slows. If exports lose price competitiveness, the current account worsens and, as a result, jobs are lost. A wage-price spiral may follow; very high inflation (hyperinflation) destroys confidence in money.
+   Against (why it may not be)
+   L4: However, it depends on the rate: low, stable inflation (about 2%, a common government target) causes few problems, and index-linked wages, pensions and benefits protect real incomes.
+   L4: On the other hand, mild demand-pull inflation often comes with rising output, profits and employment, and borrowers (including a government with large debts) gain as the real value of debt falls.
+   L4: However, if inflation is lower than in trading partners, competitiveness can improve, and it is better than deflation (delayed spending, recession).
+   Conclusion: Overall, inflation is not always harmful: it depends on the rate (low and stable vs high), whether it is expected, whether incomes keep up, its cause and inflation in other countries.
+
+146. Explain two causes of deflation.
+   Point 1
+   L1: A fall in aggregate demand causes "bad" deflation, e.g. in a recession, with high unemployment, low confidence, high interest rates or falling exports.
+   L3: Because firms cannot sell their output, they cut prices to sell unsold stock. As a result the general price level falls, and output also falls.
+   Point 2
+   L1: A rise in aggregate supply causes "good" deflation, e.g. new technology, higher productivity, or lower raw material or energy costs.
+   L3: Because firms' costs fall, they can cut prices; therefore the general price level falls while output rises.
+   Other points: an appreciation of the currency makes imports and imported raw materials cheaper; more competition, e.g. from online retailers or cheaper foreign producers; a fall in the money supply / bank lending.
+   Avoid: saying deflation is always bad - deflation caused by higher productivity can raise living standards.
+
+147. Discuss whether deflation is harmful for an economy.
+   For (why it may be harmful: "bad" deflation from falling AD)
+   L1: Consumers delay buying (especially durables) because they expect lower prices.
+   L2: Use the case: name the country and compare two of its figures, e.g. "inflation fell from 1.0% to -1.5%". Here: workers and borrowers.
+   L3: Because AD falls further, firms' revenues and profits fall, therefore they cut output, investment and jobs; consequently unemployment rises. The real value of debt rises, so borrowers cut spending and more firms go bankrupt. As a result a deflationary spiral can start (falling demand, falling prices, falling demand). Interest rates cannot go much below zero, so monetary policy is weak.
+   Against (why it may not be: "good" deflation from rising AS)
+   L4: However, it depends on the cause: deflation from higher productivity or new technology comes with rising output and real incomes.
+   L4: On the other hand, the purchasing power of money rises, so consumers, savers and people on fixed incomes gain; exports become more price competitive, so the current account may improve; and mild, short-lived price falls (e.g. lower oil prices) do little damage.
+   Conclusion: Overall, deflation is usually harmful when it comes from falling AD and is expected to continue, but deflation from higher productivity is not. It depends on the cause (falling AD vs rising AS), how large and long it is, and expectations.
+
+148. Which combination of policies is most likely to reduce inflation?
+   Look for policies that REDUCE aggregate demand or RAISE aggregate supply:
+   - monetary: higher interest rates, less growth of the money supply / bank lending
+   - fiscal: higher income tax and/or lower government spending
+   - supply-side: education and training, more competition -> higher productivity, lower costs
+   Wrong options (they raise AD or costs):
+   - lower interest rates, lower income tax, higher government spending
+   - a depreciation of the currency: it makes imports dearer
+   Careful: higher indirect taxes (e.g. VAT) cut AD but raise prices at first; higher income tax is the safer choice.
+   Limitations for Paper 2: contractionary policies can cut growth and raise unemployment; time lags; higher interest rates work poorly on cost-push inflation.
+
+149. Explain two policies a government could use to reduce deflation.
+   Point 1
+   L1: Monetary policy: the central bank cuts interest rates.
+   L3: Because borrowing becomes cheaper and saving less rewarding, consumer spending and investment rise. Therefore aggregate demand (AD) rises, and as a result output and employment rise and prices stop falling.
+   Point 2
+   L1: Fiscal policy: the government raises its spending (e.g. on infrastructure) or cuts income tax.
+   L3: Higher government spending raises AD directly and creates jobs, while a tax cut raises disposable income and therefore consumer spending. Consequently AD rises and prices stop falling.
+   Other points: increase the money supply (e.g. quantitative easing), so there is more lending and spending.
+   However, interest rates near zero cannot be cut much further; if confidence is low, people may save the extra income rather than spend it; tax cuts and extra spending increase the budget deficit and government debt; and there are time lags.
+   Avoid: suggesting only supply-side policies - they mainly raise AS and do not fix weak demand.
+
+150. Discuss whether supply-side policies are the best way to reduce inflation.
+   For (why they may be the best way)
+   L1: Education and training, infrastructure, deregulation, lower corporation tax and privatisation can raise productivity.
+   L2: Use the case: name the country and compare two of its figures, e.g. "inflation rose from 2.1% to 4.5%". Here: firms facing higher costs and households facing higher prices.
+   L3: Because higher productivity lowers costs per unit, cost-push inflation falls. Productive capacity (AS) also rises, therefore output can meet higher AD without prices rising. As a result, unlike contractionary policies, inflation falls while growth and employment can rise, and competitiveness improves in the long run.
+   Against (why they may not be)
+   L4: However, there are long time lags: training or new infrastructure takes years, and in the short term the extra government spending has an opportunity cost and may raise AD (and prices).
+   L4: On the other hand, results are uncertain: workers may not take up training and firms may not invest tax savings; deregulation and weaker trade unions can reduce workers' rights and job security.
+   Conclusion: Overall, they are best for long-run, cost-push inflation, but for a sudden rise in demand-pull inflation higher interest rates or fiscal tightening work faster. It depends on the cause of inflation and how quickly it must fall; a combination is often used.
+
+151. What is meant by the term standard of living?
+   The standard of living is the level of welfare (well-being) of the people in a country.
+   - material standard of living: the quantity and quality of goods and services people can buy (income)
+   - non-material: health, education, housing, working conditions, leisure, freedom, a clean environment
+   - usually compared using real GDP per head and the Human Development Index (HDI)
+   Avoid: defining it only as "how rich people are".
+
+152. Identify two indicators that can be used to compare living standards.
+   Main indicators:
+   - real GDP per head (per capita)
+   - Human Development Index (HDI)
+   Other indicators:
+   - real GNI per head at purchasing power parity (PPP)
+   - life expectancy at birth, infant mortality rate
+   - literacy rate, mean years of schooling
+   - access to clean water, sanitation, doctors per 1,000 people
+   - ownership of consumer durables (e.g. cars, mobile phones), internet access
+   - Multidimensional Poverty Index (MPI), happiness / well-being surveys
+   Avoid: "GDP" alone - write REAL GDP PER HEAD.
+
+153. What is meant by real GDP per head?
+   Real GDP per head is the total output (income) of a country, adjusted for inflation, divided by its population.
+   - GDP = total value of goods and services produced in a country in a year
+   - "real" = measured at constant (base-year) prices, so the effect of inflation is removed
+   - "per head" = average output / income per person
+   - real GDP per head = real GDP / population
+   Avoid: leaving out "real" or "per head" - both are needed for full marks.
+
+154. Explain why real GDP per head is used rather than GDP to compare living standards.
+   Point 1
+   L1: Real GDP removes the effect of inflation, whereas nominal GDP can rise just because prices rise.
+   L3: Because real GDP is measured at constant prices, it shows the change in actual output. Therefore real GDP per head can be compared over time and (using PPP) between countries.
+   Point 2
+   L1: Per head allows for population: total GDP ignores it.
+   L3: A country with a large population can have a high total GDP but little per person; therefore dividing by population shows the average output / income available to each person. For example, if real GDP grows 3% but population grows 4%, real GDP per head falls, so average living standards fall.
+   Avoid: comparing countries using total GDP.
+
+155. Calculate the real GDP per head of the country.
+   Example: nominal GDP = $800 bn, price index = 125 (base year = 100), population = 40 m
+   - real GDP = nominal GDP x 100 / price index
+   - real GDP = 800 x 100 / 125 = $640 bn
+   - real GDP per head = real GDP / population
+   - = $640,000 m / 40 m = $16,000
+   - so each person has, on average, $16,000 of output at base-year prices
+   Order does not matter: $800 bn / 40 m = $20,000 nominal per head; x 100 / 125 = $16,000.
+   Avoid: mixing units - 1 bn = 1,000 m.
+
+156. Explain two limitations of using real GDP per head to compare living standards.
+   Point 1
+   L1: Real GDP per head is an average, so it ignores the distribution of income.
+   L3: A few very rich people can raise GDP per head while most people stay poor; therefore a high GDP per head can hide widespread poverty, and as a result it may overstate the living standards of most people.
+   Point 2
+   L1: It ignores non-market output and the informal (hidden) economy, e.g. subsistence farming, housework and cash-in-hand work.
+   L3: Because this output is not recorded, GDP per head understates output; consequently living standards may be higher than the figure suggests.
+   Other points: it ignores quality of life (health, education, crime, freedom, working hours and leisure); it ignores environmental damage, as pollution and congestion can rise with output; it ignores what is produced (defence spending or capital goods do not raise current living standards much); comparisons need one currency, but exchange rates change and do not reflect the cost of living, so use PPP; data may be inaccurate in some countries.
+   Avoid: just naming a limitation - say how it makes GDP per head misleading.
+
+157. Explain why purchasing power parity (PPP) is used when comparing GDP per head.
+   Point 1
+   L1: To compare countries, GDP per head must be converted into one currency, usually US$.
+   L3: Market exchange rates change often and do not reflect what money actually buys in each country. Because prices are often much lower in low-income countries, $1 buys more there; therefore converting at market rates can understate their living standards.
+   Point 2
+   L1: PPP exchange rates convert GDP so that the same basket of goods and services costs the same in each country.
+   L3: Therefore GDP per head at PPP shows real purchasing power, and as a result the comparison of living standards is fairer. For example, GDP per head of $2,000 at market rates is worth $6,000 at PPP if prices there are a third of US prices.
+   Avoid: saying PPP removes inflation - that is what "real" does.
+
+158. What is the Human Development Index (HDI)?
+   The HDI is a composite measure of living standards published by the United Nations (UNDP), with a value between 0 and 1.
+   It combines three dimensions:
+   - health: life expectancy at birth
+   - education: mean years of schooling (adults aged 25+) and expected years of schooling (children starting school)
+   - standard of living (income): GNI per head at purchasing power parity (PPP $)
+   - the closer to 1, the higher human development (very high: 0.800 or more; low: below 0.550)
+   - countries are ranked by their HDI value
+   Avoid: "literacy rate" or "GDP per head" as components - those were in the old HDI.
+
+159. Explain why HDI may be a better indicator of living standards than real GDP per head.
+   Point 1
+   L1: HDI is a broader measure: it includes health and education as well as income.
+   L3: Life expectancy reflects nutrition, healthcare, clean water and sanitation, and years of schooling reflect opportunities and future earning power. Therefore HDI shows whether higher income is turned into longer, healthier, better-educated lives.
+   Point 2
+   L1: Two countries with similar GDP per head can have very different HDI values.
+   L3: For example, if one spends more on healthcare and education, its people live longer and are better educated; as a result its living standards are higher, which GDP per head alone does not show. HDI also measures income at PPP, which allows for different price levels.
+   Avoid: saying HDI "includes everything" - it has only three dimensions.
+
+160. Explain two disadvantages of using HDI to measure living standards.
+   Point 1
+   L1: HDI ignores the distribution of income and inequality, because it uses averages.
+   L3: A country can have a high HDI while many people are poor; therefore HDI may overstate the living standards of the poorest.
+   Point 2
+   L1: HDI measures the quantity of education (years), not its quality, and life expectancy shows the length of life, not healthy life or the quality of healthcare.
+   L3: Therefore two countries with the same years of schooling and life expectancy can have very different standards of teaching and healthcare; as a result HDI may give a misleading comparison.
+   Other points: it leaves out freedom, political rights, crime, pollution, working hours and housing; its three dimensions have equal weight, which may not reflect what matters most to people; data may be unreliable or out of date in low-income countries; it changes slowly, so it is less useful for short-run comparisons.
+   Avoid: listing the components as "disadvantages".
+
+161. Discuss whether HDI is a better measure of living standards than real GDP per head.
+   For (why HDI may be better)
+   L1: HDI is broader: it includes health (life expectancy) and education (years of schooling) as well as income, measured as GNI per head at PPP to allow for price differences.
+   L2: Use the case: name the country and compare two of its figures, e.g. "HDI rose from 0.62 to 0.66". Here: people whose health, schooling or income changed.
+   L3: Because health and education are included, HDI shows how well income is turned into human development and is less distorted by a small rich group. As a result countries with similar GDP per head can have different HDI values.
+   Against (why GDP per head may be better / HDI also has weaknesses)
+   L4: However, GDP per head is simpler to calculate and updated more often (every quarter / year), and income still matters because it pays for healthcare, education and consumer goods.
+   L4: On the other hand, HDI also ignores inequality, the environment, freedom, crime and the quality of education, and it weights its three dimensions equally, which is a value judgement. Both rely on data that may be inaccurate in some countries.
+   Conclusion: Overall, HDI is usually the better indicator of overall living standards because it is broader, but neither is perfect. It depends on what is compared (income or well-being) and on data quality; it is best to use both, plus other indicators (e.g. inequality data, MPI).
+
+162. Explain why living standards may differ between countries.
+   Point 1
+   L1: Real income per head differs because productivity differs, due to the quantity and quality of resources (natural resources, capital, technology) and the education and skills of the workforce (human capital).
+   L3: Because workers with more capital, better technology and more skills produce more, they earn higher real incomes; therefore they can buy more goods and services, and as a result living standards are higher.
+   Point 2
+   L1: Access to healthcare, clean water, sanitation and nutrition differs between countries.
+   L3: Where these are poor, people are ill more often and live shorter lives; therefore they can work and learn less, and consequently both their welfare and their incomes are lower.
+   Other points: infrastructure (transport, power, communications); rapid population growth means output per head grows slowly; political stability, corruption, war and natural disasters; distribution of income (an unequal country may have high GDP per head but many poor people); access to trade, foreign investment and aid.
+   Avoid: just listing - for "explain", say how each affects income or welfare per person.
+
+163. Explain why living standards may differ within a country.
+   Point 1
+   L1: Income and wealth are unequally distributed: some people earn high wages, profits or rent; others low wages or none.
+   L3: Because education, skills and qualifications differ, people earn different wages, and unemployed people rely on benefits and have low incomes. Ownership of wealth (land, property, shares) gives some people extra income. Therefore some households can afford far more goods and services than others.
+   Point 2
+   L1: Living standards differ between regions, e.g. urban and rural areas.
+   L3: Because urban areas usually have more jobs, higher wages and better services, people in rural areas often have lower incomes and less access to healthcare, schools, clean water and transport. As a result their welfare is lower.
+   Other points: age and family size (pensioners and large families often have less income per person); discrimination by gender, ethnicity or disability can lower pay and job chances.
+   Avoid: forgetting to explain the link to income or access to services.
+
+164. Using the information in the table, compare the living standards of the two countries.
+   Method: compare EACH indicator, quote figures, then judge.
+   Example: Country X: GDP per head $15,000, HDI 0.70, life expectancy 68 years. Country Y: GDP per head $12,000, HDI 0.76, life expectancy 74 years.
+   - X has the higher income: GDP per head $3,000 (25%) higher, so a higher material standard of living
+   - Y has the higher HDI (0.76 vs 0.70) and people live 6 years longer, so better health and education
+   - so on the broader measure Y has the higher living standards
+   - but averages hide inequality: income distribution data is needed
+   - other information needed: PPP figures, pollution, working hours, size of the informal economy, data accuracy
+   Conclusion: it depends on the indicator used; Y probably has the higher overall living standards because HDI is the broader measure.
+   Avoid: copying the figures without comparing them (use "higher than", "% more").
+
+165. Analyse how an increase in real GDP per head can improve living standards.
+   Point 1
+   L1: Higher real GDP per head means more goods and services are produced per person, so average real income rises.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP per head rose from $4,200 to $4,600". Here: households can afford more and better food, housing and consumer goods.
+   L3: Because firms produce more, they employ more workers; therefore unemployment and poverty fall, and as a result more households enjoy a higher material standard of living. People may also be able to work fewer hours and enjoy more leisure.
+   Point 2
+   L1: Tax revenue rises without higher tax rates.
+   L2: Use the case again: compare two figures, e.g. "health spending rose from 3% to 4% of GDP". Here: patients, pupils and users of public services.
+   L3: Because the government has more revenue, it can spend more on healthcare, education and infrastructure. Therefore better healthcare raises life expectancy and better education raises skills; consequently future incomes and living standards rise.
+   Avoid: stopping at "income rises" - finish each chain with what people get and why living standards rise.
+
+166. Discuss whether a rise in real GDP per head will always increase living standards.
+   For (why it may increase living standards)
+   L1: A rise in real GDP per head means higher average real income, so people can buy more goods and services.
+   L2: Use the case: name the country and compare two of its figures, e.g. "real GDP per head rose from $4,200 to $4,600". Here: workers who gain jobs.
+   L3: Because firms produce more, they create more jobs; therefore unemployment and absolute poverty fall. Tax revenue also rises, so the government can spend more on healthcare, education and infrastructure; consequently people live longer, healthier lives.
+   Against (why it may not)
+   L4: However, the extra income may go mainly to the rich: if inequality rises, many people gain little.
+   L4: On the other hand, output may rise because people work longer hours (less leisure, more stress); growth may cause pollution, congestion and loss of natural resources, lowering quality of life; and the extra output may be capital goods or defence, not consumer goods.
+   L4: However, GDP per head has limits: a shift from the informal economy into recorded output exaggerates the rise, and it ignores health, education, freedom and crime.
+   Conclusion: Overall, it usually raises material living standards, but not always for everyone. It depends on how the extra income is distributed, what is produced, the effects on the environment and working hours, and how the extra tax revenue is spent.
+
+167. Define the term absolute poverty.
+   Absolute poverty is when a person's income is too low to buy the basic necessities needed to survive.
+   - basic necessities: enough food, clean water, shelter, clothing, basic healthcare and sanitation
+   - measured against a fixed international poverty line: the World Bank line is $3.00 a day at PPP (2021 prices; older books: $2.15 or $1.90)
+   - most common in low-income (developing) countries
+   Avoid: "being poor" or "low income" alone - link it to NOT being able to afford basic NEEDS.
+
+168. Define the term relative poverty.
+   Relative poverty is when a person's income is well below the average income in their country, so they cannot afford the standard of living that most people there enjoy.
+   - often measured as household income below 60% (or 50%) of median income
+   - basic needs may be met, but people cannot take part in normal activities (e.g. internet, school trips, holidays)
+   - it exists in all countries, including high-income countries
+   Avoid: defining it without the comparison with the AVERAGE income in that country.
+
+169. Explain the difference between absolute poverty and relative poverty.
+   Point 1
+   L1: Absolute poverty is income too low to buy the basic necessities (food, clean water, shelter) needed to survive, whereas relative poverty is income well below the average in that society, e.g. below 60% of median income.
+   L3: Absolute poverty is measured against a fixed line (e.g. $3.00 a day at PPP), whereas relative poverty is measured against the rest of the population; therefore the relative poverty line rises as average incomes rise. As a result a person can be in relative poverty without being in absolute poverty.
+   Point 2
+   L1: Absolute poverty is mainly found in low-income countries, whereas relative poverty exists in every country.
+   L3: Absolute poverty can, in theory, be eliminated, whereas relative poverty can be reduced but hardly ever removed, because while incomes are unequal some people are likely to stay well below the average.
+   Avoid: two separate definitions with no comparison - link them with "whereas".
+
+170. Calculate the relative poverty line.
+   Example: median household income = $24,000 a year; poverty line = 60% of median
+   - 60 / 100 x 24,000 = $14,400 a year
+   - households with income below $14,400 are in relative poverty
+   - if the median rises to $30,000, the line rises to 0.6 x 30,000 = $18,000, even if the poor are no worse off
+   - share in poverty: e.g. 3 m out of 20 m people = 3 / 20 x 100 = 15% of the population
+   Avoid: using the mean when the question says median.
+
+171. Explain why relative poverty may increase even when absolute poverty falls.
+   Point 1
+   L1: Absolute poverty is measured against a fixed standard (basic needs), whereas relative poverty is measured against average income.
+   L3: During economic growth, the incomes of the poor may rise enough to buy basic necessities; therefore absolute poverty falls.
+   Point 2
+   L1: The relative poverty line (e.g. 60% of median income) rises with average income.
+   L3: If the incomes of middle and high earners rise faster, average (median) income rises more, so the line rises with it. As a result more people fall below the line even though their real income rose, and relative poverty increases. This happens when inequality widens, e.g. gains go mainly to skilled workers and owners of capital.
+
+172. Explain two causes of poverty.
+   Point 1
+   L1: Unemployment causes poverty.
+   L3: Because unemployed people earn no wage, they rely on (low) benefits; therefore their income may be too low to afford basic necessities, and as a result they fall into poverty.
+   Point 2
+   L1: A lack of education and skills causes poverty.
+   L3: Because low-skilled workers have low productivity, they can only get low-paid jobs or are unemployed; consequently their income is low and they may be unable to afford necessities.
+   Other points: low wages in part-time or casual jobs; illness or disability (unable to work, or only part-time, plus medical costs); old age (a small state pension and savings); large families (income shared among more dependants, so income per person is low); discrimination (gender, ethnicity, disability) means lower pay and fewer jobs; poor infrastructure in rural areas means few jobs and low productivity; low or no state benefits; inflation reducing real incomes.
+   Avoid: just naming causes - explain HOW each lowers income.
+
+173. Analyse how a lack of education can cause poverty.
+   Point 1
+   L1: People with little education have few skills and qualifications.
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment is 12% for people with no qualifications but 4% for graduates". Here: low-skilled workers and their families.
+   L3: Because their labour productivity is low, employers pay them low wages, and they can only get low-skilled, insecure jobs, or no job at all. Therefore their income is low or zero; as a result they cannot afford basic necessities and fall into absolute or relative poverty.
+   Point 2
+   L1: Poor families cannot afford good healthcare, food or education for their children.
+   L2: Use the case again: compare two figures, e.g. "school completion was 45% in poor areas and 80% in rich ones". Here: children in poor households.
+   L3: Because these children also leave school early with few skills, they too get low-paid jobs; consequently the cycle of poverty continues. A poorly educated workforce also lowers productivity and growth in the whole economy, so fewer well-paid jobs are created.
+   Avoid: skipping steps - keep the chain linked: lack of education, low skills, low productivity, low wages, poverty.
+
+174. Explain why poverty can be passed on from one generation to the next.
+   Point 1
+   L1: Poor families cannot afford good food, healthcare or school costs (fees, books, uniforms, transport).
+   L3: Children may also leave school early to work and help the family; therefore they gain few skills and qualifications. Poor health and nutrition also reduce their ability to learn and work.
+   Point 2
+   L1: As adults, people with few skills get only low-paid jobs or are unemployed.
+   L3: Because they in turn have low incomes, they cannot invest in their own children's education; as a result poverty passes to the next generation. This is the cycle of poverty; free education, healthcare and support for poor families can break it.
+
+175. Explain two consequences of poverty.
+   Point 1
+   L1: Poverty leads to poor health and lower life expectancy.
+   L3: Because poor people have a poor diet, poor housing and little healthcare, they are ill more often; therefore they live shorter lives and can work less.
+   Point 2
+   L1: Poverty leads to low education.
+   L3: Because children from poor families leave school early, they have low skills and low incomes later; consequently the cycle of poverty continues.
+   Other points: social exclusion (unable to take part in the normal activities of society); more crime and social unrest; for the economy, lower productivity and output, less consumer spending and lower tax revenue; for the government, more spending on benefits and healthcare (opportunity cost); more inequality and lower living standards (lower HDI).
+
+176. Explain two policies a government could use to reduce poverty.
+   Point 1
+   L1: The government can improve education and training.
+   L3: Because workers gain higher skills, their productivity rises; therefore they can get better-paid jobs, and as a result their income may rise above the poverty line.
+   Point 2
+   L1: The government can pay state benefits (unemployment, disability, child benefit) and pensions, funded by progressive taxation.
+   L3: Because revenue from high earners funds these payments, people who cannot work receive an income; therefore they can afford basic necessities, and consequently poverty falls.
+   Other points: promote economic growth (more jobs and higher wages); improve healthcare, so people can work more, and more productively; a national minimum wage raises the pay of the lowest-paid workers; create more employment, e.g. infrastructure projects, help for small firms; free or subsidised basic services such as school meals, healthcare and housing.
+   Avoid: "give money to the poor" with no detail - name the benefit and explain the effect.
+
+177. Analyse how economic growth can reduce poverty.
+   Point 1
+   L1: Economic growth is an increase in real GDP, so firms produce more and need more workers (derived demand for labour).
+   L2: Use the case: name the country and compare two of its figures, e.g. "unemployment fell from 6.8% to 5.9%". Here: unemployed and low-paid workers.
+   L3: Because unemployment falls, unemployed people gain a wage income, and higher demand for labour can push up wages, including for low-paid workers. Therefore households move above the poverty line and can afford basic necessities.
+   Point 2
+   L1: Tax revenue rises without higher tax rates.
+   L2: Use the case again: compare two figures, e.g. "tax revenue rose from $20 bn to $23 bn". Here: poor families who rely on public services.
+   L3: Because the government has more revenue, it can spend more on benefits, education, healthcare and infrastructure for the poor. Consequently skills and productivity rise, which helps to break the cycle of poverty.
+   However, if the gains go mainly to the rich, inequality and relative poverty may rise.
+
+178. Analyse how a progressive tax system can be used to redistribute income.
+   Point 1
+   L1: A progressive tax takes a higher percentage of income as income rises, e.g. 10% on low incomes, 40% on high incomes.
+   L2: Use the case: name the country and compare two of its figures, e.g. "the top tax rate rose from 35% to 45%". Here: high earners pay more, while low earners keep more of their income.
+   L3: Because high earners pay a larger proportion of their income in tax, their disposable income falls by relatively more than that of low earners, who may pay little or no tax (tax-free allowance). Therefore the gap in disposable income between rich and poor narrows.
+   Point 2
+   L1: The revenue can fund state benefits, pensions and free services (healthcare, education) for poorer households.
+   L2: Use the case again: compare two figures. Here: poorer households who receive benefits and services.
+   L3: Because poorer households receive more benefits and services, their real income and living standards rise. As a result income is redistributed from rich to poor.
+   However, very high tax rates may reduce incentives to work and invest, or encourage tax avoidance and evasion.
+
+179. Explain two disadvantages of using progressive taxation to reduce poverty.
+   Point 1
+   L1: Progressive taxation can have a disincentive effect.
+   L3: Because higher tax rates apply to extra income, people may have less incentive to work longer hours, take promotion or start a business; therefore output and tax revenue may be lower than expected.
+   Point 2
+   L1: Skilled workers and entrepreneurs may move abroad (brain drain).
+   L3: Because they pay higher tax rates at home, they may move to lower-tax countries; consequently tax revenue and output fall, and there is less money to spend on helping the poor.
+   Other points: more tax avoidance and evasion, so less revenue than expected; multinational firms and investors may move to lower-tax countries, so less investment and fewer jobs; it reduces inequality but does not on its own raise the income of the poor - the revenue must be spent well; it can be complex and costly to administer.
+
+180. Discuss whether increasing state benefits is the best way to reduce poverty.
+   For (why it may be the best way)
+   L1: Higher state benefits are quick and direct: they raise the income of the unemployed, sick, disabled, elderly and large families at once.
+   L2: Use the case: name the country and compare two of its figures, e.g. "the poverty rate fell from 18% to 15%". Here: people who cannot work.
+   L3: Because benefits reach people who cannot work and would not gain from growth or a minimum wage, they reduce poverty where other policies cannot. If index-linked, they keep up with inflation. Because the poor spend most of their income, AD and jobs may also rise.
+   Against (why it may not be)
+   L4: However, it is costly: higher taxes or borrowing, and an opportunity cost (less spending on education or healthcare). If benefits are close to wages, some may stay unemployed (unemployment trap).
+   L4: On the other hand, benefits help in the short term but treat the symptoms, not the long-term causes (low skills, lack of jobs). Some benefits reach people who are not poor; some poor people do not claim them; large increases may add to demand-pull inflation unless there is spare capacity.
+   Conclusion: Overall, benefits are needed for those who cannot work, but are not the best long-term policy on their own. It depends on the cause of poverty, how well benefits are targeted and whether they are combined with education, training and job creation.
+
+181. Discuss whether a national minimum wage will reduce poverty.
+   For (why it may reduce poverty)
+   L1: A national minimum wage raises the wages of the lowest-paid workers above the free-market wage.
+   L2: Use the case: name the country and compare two of its figures, e.g. "the minimum wage rose from $8.00 to $9.50 an hour". Here: the lowest-paid workers.
+   L3: Because low-paid workers gain higher income, they can afford more necessities; as a result they spend more, raising AD. It may also increase the incentive to work rather than claim benefits, and raise productivity and morale.
+   Against (why it may not)
+   L4: However, firms' labour costs rise, so they may employ fewer workers, cut hours or replace workers with machines; if it is set above the equilibrium wage, it creates an excess supply of labour (unemployment), and those who lose their jobs become poorer.
+   L4: On the other hand, firms may pass higher costs on as higher prices; this cost-push inflation reduces real wages. It does not help the unemployed, retired, sick or disabled, often the poorest groups, or the many poor workers in the informal economy, where it is not enforced.
+   Conclusion: Overall, a moderate minimum wage is likely to reduce poverty among low-paid workers, but not remove it, as many of the poorest are not in work. It depends on how high it is set compared with the market wage, the elasticity of demand for labour, enforcement and how many of the poor are in work.
+
+182. Discuss whether improving education and healthcare is the best way to reduce poverty.
+   For (why it may be the best way)
+   L1: It tackles main causes of poverty: low skills and poor health.
+   L2: Use the case: name the country and compare two of its figures, e.g. "the share of children finishing secondary school rose from 45% to 60%". Here: children of poor families and low-skilled workers.
+   L3: Because better education raises skills and productivity, people get better-paid jobs and unemployment falls; better health means people can work more days and for more years. Therefore children of poor families gain the skills to escape poverty, which breaks the cycle of poverty. As a result HDI and long-term economic growth rise (supply-side effect).
+   Against (why it may not be)
+   L4: However, there is a long time lag: children educated now earn higher wages in 10-20 years, so in the short term it does not help the poor today.
+   L4: On the other hand, it is costly (higher taxes or borrowing; opportunity cost of other spending), and quality matters: more school places do not help if teaching is poor or there are no skilled jobs. It does not help the elderly or those too ill to work, who need benefits and pensions, and educated workers may emigrate (brain drain).
+   Conclusion: Overall, it is probably the best long-term policy, but it depends on the quality of the spending, the time scale and the cause of poverty; it works best together with benefits for those in poverty now.
+
+183. Word: interest rate
+   процентная ставка
+   Meaning: The cost of borrowing money and the reward for saving, given as a percentage of the amount per year.
+   Use: A rise in the interest rate makes saving more rewarding, therefore households save more and spend less.
+
+184. Word: borrowing costs
+   стоимость кредита
+   Meaning: The interest and fees paid on a loan; they rise when interest rates rise.
+   Use: Higher interest rates increase borrowing costs, therefore firms delay investment in new machinery.
+
+185. Word: households
+   домохозяйства (обычные люди, семьи)
+   Meaning: People living together who make joint spending decisions; they buy goods and services and supply labour.
+   Use: When interest rates rise, households save more, therefore their consumption falls.
+
+186. Word: on credit
+   в кредит
+   Meaning: Buying now with borrowed money (a loan or credit card) and paying it back later with interest.
+   Use: Lower interest rates make buying on credit cheaper, consequently sales of cars and furniture rise.
+
+187. Word: consumption
+   потребление (траты людей)
+   Meaning: Spending by households on goods and services to satisfy their wants.
+   Use: A fall in consumer confidence reduces consumption, therefore total demand falls and firms cut output.
+
+188. Word: total demand
+   совокупный спрос
+   Meaning: Another name for aggregate demand (AD): total spending on a country's goods and services.
+   Use: Lower taxes raise consumption, therefore total demand increases and firms produce more output.
+
+189. Word: inflationary pressure
+   инфляционное давление (цены тянет вверх)
+   Meaning: Forces that push the general price level up, e.g. demand growing faster than capacity or rising costs.
+   Use: Near full capacity, a rise in AD creates inflationary pressure because firms cannot raise output quickly.
+
+190. Word: cost-push inflation
+   инфляция издержек
+   Meaning: Inflation caused by higher costs of production (wages, raw materials, imports) passed on as higher prices.
+   Use: A rise in the world price of oil raises firms' costs, consequently they raise prices and cost-push inflation occurs.
+
+191. Word: define / calculate
+   дай определение / посчитай
+   Meaning: define: give the precise meaning using key terms; calculate: show the formula, working and answer with unit
+   Use: Define the unemployment rate and calculate it from the figures in the table.
+
+192. Word: explain
+   объясни (причина + почему)
+   Meaning: Give a reason and say why it happens, linking cause and effect with because or so.
+   Use: Explain why a cut in interest rates may increase consumption.
+
+193. Word: analyse
+   разбери по цепочке
+   Meaning: Build a step-by-step chain of reasoning: cause -> effect -> effect on the aim, using economic terms.
+   Use: Analyse how an increase in government spending can reduce cyclical unemployment.
+
+194. Word: discuss
+   рассмотри за и против + вывод
+   Meaning: Give arguments for and against, each developed, then a justified conclusion (it depends on...).
+   Use: Discuss whether a government should cut income tax to increase economic growth.
+
+195. Word: therefore / consequently / as a result
+   поэтому / следовательно / в итоге
+   Meaning: therefore: links a cause to its effect; consequently: links the next step; as a result: gives the outcome
+   Use: Interest rates fall, therefore borrowing is cheaper; consequently consumption rises and, as a result, AD increases.
+
+196. Word: however
+   однако
+   Meaning: Introduces the other side or a limitation of the argument; essential in discuss answers.
+   Use: A tax cut may raise consumption; however, if confidence is low, households may save the extra income instead.
+
+197. Word: it depends on
+   это зависит от
+   Meaning: Starts a justified conclusion: name the key factor that decides whether the policy will work.
+   Use: Overall, it depends on consumer confidence, because worried households may not borrow even at low interest rates.
+
+198. Word: overall
+   в целом
+   Meaning: Starts the final judgement in a discuss answer, after weighing both sides.
+   Use: Overall, supply-side policy cuts structural unemployment better than lower interest rates, because it improves skills.
+
+199. Word: fiscal policy
+   бюджетная (фискальная) политика
+   Meaning: Changes in government spending and taxation to influence aggregate demand and the economy.
+   Use: Expansionary fiscal policy raises government spending, therefore AD increases and unemployment falls.
+
+200. Word: government spending
+   госрасходы
+   Meaning: Money spent by the government on public services (e.g. education, healthcare, defence) and benefits.
+   Use: Higher government spending on infrastructure creates jobs, therefore cyclical unemployment falls.
+
+201. Word: tax revenue
+   налоговые доходы
+   Meaning: The money the government receives from all taxes in a year.
+   Use: Higher employment means more people pay income tax, therefore tax revenue rises.
+
+202. Word: budget deficit / surplus
+   дефицит / профицит бюджета
+   Meaning: deficit: government spending is greater than tax revenue in a year; surplus: tax revenue exceeds spending
+   Use: A recession cuts tax revenue and raises benefit spending, consequently the budget deficit grows.
+
+203. Word: direct / indirect tax
+   прямой / косвенный налог
+   Meaning: direct: a tax on income or wealth, paid by the person taxed; indirect: a tax on spending, e.g. VAT
+   Use: Income tax is a direct tax, but VAT is an indirect tax because it is added to the price of goods.
+
+204. Word: progressive / regressive / proportional
+   прогрессивный / регрессивный / пропорциональный
+   Meaning: progressive: high earners pay a higher % of income; regressive: low earners pay a higher %; proportional: same %
+   Use: Income tax is progressive because higher earners pay a higher percentage of their income, therefore it reduces inequality.
+
+205. Word: monetary policy
+   денежно-кредитная политика
+   Meaning: Changes in interest rates, money supply and exchange rate to influence AD, usually run by the central bank.
+   Use: The central bank can cut interest rates as expansionary monetary policy, therefore borrowing and AD rise.
+
+206. Word: money supply
+   денежная масса
+   Meaning: The total amount of money (notes, coins and bank deposits) in an economy.
+   Use: If the money supply grows faster than output, too much money chases too few goods, therefore prices rise.
+
+207. Word: exchange rate
+   курс валюты
+   Meaning: The price of one currency in terms of another currency.
+   Use: A fall in the exchange rate makes exports cheaper abroad, therefore export sales and AD rise.
+
+208. Word: expansionary / contractionary
+   стимулирующая / сдерживающая
+   Meaning: expansionary: policy to increase AD, e.g. tax or interest rate cuts; contractionary: policy to reduce AD
+   Use: Expansionary policy is used in a recession, whereas contractionary policy is used to reduce demand-pull inflation.
+
+209. Word: supply-side policy
+   политика предложения
+   Meaning: Policies that increase the productive capacity of the economy and make markets work more efficiently.
+   Use: Training is a supply-side policy because it raises productivity, therefore output can grow without inflation.
+
+210. Word: deregulation
+   дерегулирование (меньше правил)
+   Meaning: Removing or reducing government rules and controls on firms and markets to increase competition.
+   Use: Deregulation lets new firms enter a market, therefore competition increases and prices may fall.
+
+211. Word: incentives
+   стимулы
+   Meaning: Rewards or motives that encourage people or firms to act, e.g. lower income tax encourages work.
+   Use: Lower corporation tax increases the incentive to invest, therefore productive capacity grows.
+
+212. Word: productivity
+   производительность
+   Meaning: Output per worker or per hour worked; how efficiently resources are used.
+   Use: Training raises labour productivity, therefore costs per unit fall and exports become more competitive.
+
+213. Word: productive capacity
+   производственный потенциал
+   Meaning: The maximum output an economy can produce when all its resources are fully used.
+   Use: Investment in new machinery increases productive capacity, therefore the PPC shifts outwards.
+
+214. Word: spare capacity
+   свободные мощности
+   Meaning: Unused resources, such as unemployed workers and idle machines, so output can rise without much inflation.
+   Use: In a recession there is spare capacity, therefore higher AD raises output without much inflationary pressure.
+
+215. Word: time lag
+   задержка эффекта
+   Meaning: The delay between a policy change and its full effect on the economy.
+   Use: Monetary policy works with a time lag, therefore a rate cut may help only after the recession has ended.
+
+216. Word: balance of payments
+   платёжный баланс
+   Meaning: A record of all economic transactions between a country and the rest of the world over a year.
+   Use: Higher incomes increase spending on imports, therefore the current account of the balance of payments may worsen.
+
+217. Word: redistribution of income
+   перераспределение доходов
+   Meaning: Moving income from richer to poorer people, e.g. through progressive taxes and state benefits.
+   Use: Progressive taxes and state benefits achieve redistribution of income, therefore income inequality falls.
+
+218. Word: economic growth
+   экономический рост
+   Meaning: An increase in real GDP, or in the productive capacity of the economy.
+   Use: Economic growth raises incomes and creates jobs; however, it may also increase pollution.
+
+219. Word: real GDP
+   реальный ВВП
+   Meaning: The total value of output produced in a country in a year, adjusted for inflation.
+   Use: Nominal GDP may rise only because prices rise, therefore economists use real GDP to measure growth.
+
+220. Word: output
+   объём производства
+   Meaning: The total amount of goods and services produced.
+   Use: Higher AD leads firms to increase output, therefore they need more workers and unemployment falls.
+
+221. Word: recession
+   рецессия (спад)
+   Meaning: A fall in real GDP for two consecutive quarters (six months).
+   Use: In a recession firms cut output, therefore they need fewer workers and cyclical unemployment rises.
+
+222. Word: unemployment rate
+   уровень безработицы
+   Meaning: The percentage of the labour force that is unemployed: unemployed / labour force x 100.
+   Use: A higher unemployment rate means more people claim benefits, therefore government spending rises.
+
+223. Word: labour force
+   рабочая сила
+   Meaning: People of working age who are employed or unemployed (willing, able and looking for work).
+   Use: If the labour force grows faster than the number of jobs, the unemployment rate rises.
+
+224. Word: full employment
+   полная занятость
+   Meaning: When everyone willing and able to work at the current wage rate has a job; in practice unemployment is at its lowest level (not zero), as some frictional unemployment remains.
+   Use: Near full employment there is little spare capacity, therefore higher AD mainly causes demand-pull inflation.
+
+225. Word: frictional / structural
+   фрикционная / структурная
+   Meaning: frictional: short-term, people between jobs; structural: long-term, industry decline, skills mismatch
+   Use: Frictional unemployment is short term, but structural unemployment lasts longer because workers need retraining.
+
+226. Word: cyclical / seasonal
+   циклическая / сезонная
+   Meaning: cyclical: caused by low AD in a recession; seasonal: work is available only at certain times of year
+   Use: Cyclical unemployment rises in a recession because AD falls, while seasonal unemployment rises when the tourist season ends.
+
+227. Word: inflation / deflation
+   инфляция / дефляция
+   Meaning: inflation: a sustained rise in the general price level; deflation: a sustained fall in it
+   Use: Inflation reduces the purchasing power of money, while deflation raises the real value of debt.
+
+228. Word: CPI
+   индекс потребительских цен
+   Meaning: Consumer Prices Index: a weighted index of the prices of a basket of goods and services bought by households.
+   Use: The inflation rate is calculated as the percentage change in the CPI over a year.
+
+229. Word: demand-pull inflation
+   инфляция спроса
+   Meaning: Inflation caused by AD rising faster than the economy can produce: too much money chasing too few goods.
+   Use: A consumer boom raises AD faster than output can grow, therefore demand-pull inflation occurs.
+
+230. Word: purchasing power
+   покупательная способность
+   Meaning: The amount of goods and services that a given sum of money can buy.
+   Use: If prices rise faster than pensions, pensioners lose purchasing power, therefore their living standards fall.
+
+231. Word: savers / lenders / borrowers
+   вкладчики / кредиторы / заёмщики
+   Meaning: savers: put unspent income aside; lenders: give loans and charge interest; borrowers: take loans, pay interest
+   Use: When inflation is above the interest rate, savers and lenders lose, while borrowers gain as the real value of debt falls.
+
+232. Word: real wages
+   реальная зарплата
+   Meaning: Wages adjusted for inflation; they show how many goods and services wages can actually buy.
+   Use: If wages rise by less than inflation, real wages fall, therefore workers' living standards fall.
+
+233. Word: living standards
+   уровень жизни
+   Meaning: The economic welfare of people: their income, consumption, health, education and quality of life.
+   Use: Higher real GDP per head usually raises living standards; however, the gains may go mainly to the rich.
+
+234. Word: real GDP per head
+   реальный ВВП на душу населения
+   Meaning: Real GDP divided by the population: average output or income per person, adjusted for inflation.
+   Use: If real GDP grows faster than the population, real GDP per head rises, therefore average living standards improve.
+
+235. Word: HDI
+   индекс человеческого развития
+   Meaning: Human Development Index, 0 to 1: life expectancy, education (years of schooling) and GNI per head at PPP.
+   Use: HDI includes health and education as well as income, therefore it gives a wider picture of living standards.
+
+236. Word: life expectancy
+   ожидаемая продолжительность жизни
+   Meaning: The average number of years a newborn baby is expected to live.
+   Use: Better healthcare and clean water raise life expectancy, therefore a country's HDI increases.
+
+237. Word: absolute / relative poverty
+   абсолютная / относительная бедность
+   Meaning: absolute: cannot afford basic needs (food, water, shelter); relative: income well below the country's average
+   Use: Economic growth can reduce absolute poverty; however, relative poverty may stay if the gap between rich and poor widens.
+
+238. Word: income inequality
+   неравенство доходов
+   Meaning: Unequal distribution of income: the gap between the incomes of the rich and the poor.
+   Use: Cutting the top rate of income tax may raise incentives; however, it can increase income inequality.
+
+239. Word: state benefits
+   пособия
+   Meaning: Payments from the government to people in need, e.g. the unemployed, the sick, pensioners and poor families.
+   Use: State benefits raise the incomes of the poor, therefore poverty falls, but they may reduce the incentive to work.
+
+240. Word: minimum wage
+   минимальная зарплата
+   Meaning: The lowest wage per hour that employers are legally allowed to pay workers.
+   Use: A higher minimum wage raises the income of low-paid workers; however, firms may hire fewer workers as costs rise.
+
+241. Word: human capital
+   человеческий капитал (навыки людей)
+   Meaning: The skills, knowledge, education and health of workers that make them productive.
+   Use: Spending on education increases human capital, therefore workers' productivity and wages rise.
+
+242. Word: opportunity cost
+   альтернативная стоимость (то, от чего отказался)
+   Meaning: The next best alternative given up when a choice is made.
+   Use: If the government spends more on defence, the opportunity cost may be fewer new schools and hospitals.
+
+243. Word: aggregate demand (AD)
+   совокупный спрос
+   Meaning: Total spending on a country's goods and services: C + I + G + (X - M).
+   Use: A cut in interest rates raises consumption and investment, therefore AD increases and output rises.
+
+244. Word: aggregate supply (AS)
+   совокупное предложение
+   Meaning: The total output that all firms in an economy are willing and able to produce at each price level.
+   Use: Supply-side policies increase AS, therefore the economy can produce more without causing inflation.
+
+245. Word: central bank
+   центральный банк
+   Meaning: The bank that issues the currency, sets interest rates and acts as banker to the government and banks.
+   Use: The central bank raises interest rates to reduce inflation, therefore borrowing and consumer spending fall.
+
+246. Word: national debt
+   государственный долг
+   Meaning: The total amount of money the government owes, built up from past budget deficits.
+   Use: Repeated budget deficits increase the national debt, therefore more tax revenue is spent on interest payments.
+
+247. Word: crowding out
+   эффект вытеснения (частных инвестиций)
+   Meaning: When higher government borrowing raises interest rates and so reduces private sector investment.
+   Use: If government borrowing pushes up interest rates, crowding out occurs because firms invest less.
+
+248. Word: subsidy
+   субсидия
+   Meaning: A payment by the government to producers to lower their costs and encourage more output.
+   Use: A subsidy to bus companies lowers their costs, therefore fares can fall and more people use buses.
+
+249. Word: privatisation
+   приватизация
+   Meaning: The transfer of firms or industries from the public sector to the private sector.
+   Use: Privatisation introduces the profit motive, therefore firms may cut costs and become more efficient.
+
+250. Word: investment
+   инвестиции (траты фирм на оборудование)
+   Meaning: Spending by firms on capital goods such as machinery, equipment and buildings.
+   Use: Lower interest rates make investment cheaper to finance, therefore firms buy more machinery and capacity grows.
+
+251. Word: infrastructure
+   инфраструктура
+   Meaning: The basic facilities an economy needs, such as roads, railways, ports, power and internet networks.
+   Use: Better infrastructure cuts firms' transport costs, therefore productivity rises and exports become more competitive.
+
+252. Word: disposable income
+   располагаемый доход (после налогов)
+   Meaning: Income after direct taxes are paid and state benefits are received; it can be spent or saved.
+   Use: A cut in income tax raises disposable income, therefore consumption increases.
+
+253. Word: consumer confidence
+   доверие потребителей
+   Meaning: How optimistic households feel about their future incomes, jobs and the economy.
+   Use: When consumer confidence falls, households save more and spend less, therefore AD falls.
+
+254. Word: depreciation of a currency
+   обесценивание валюты
+   Meaning: A fall in the value of a currency against other currencies in a floating exchange rate system.
+   Use: A depreciation of the currency makes exports cheaper and imports dearer, therefore the current account may improve.
+
+255. Word: current account
+   счёт текущих операций (платёжного баланса)
+   Meaning: Part of the balance of payments: trade in goods and services, primary income and secondary income.
+   Use: Lower costs make exports more competitive, therefore export revenue rises and the current account improves.
+
+256. Word: wage-price spiral
+   спираль зарплат и цен
+   Meaning: Higher prices lead workers to demand higher wages, which raise costs and prices again, and so on.
+   Use: Workers demand pay rises to keep up with inflation, consequently firms raise prices again and a wage-price spiral begins.
+
+257. Word: trade union
+   профсоюз
+   Meaning: An organisation of workers that bargains with employers for better pay and working conditions.
+   Use: A strong trade union may win higher wages; however, this raises firms' costs and can cause cost-push inflation.
+
+258. Word: menu costs
+   издержки меню (затраты на смену цен)
+   Meaning: The costs to firms of changing prices often, e.g. reprinting menus, price lists and labels.
+   Use: High inflation forces firms to change prices often, therefore their menu costs rise.
+
+259. Word: base year
+   базовый год
+   Meaning: The year a price index is compared with; its index number is set at 100.
+   Use: An index number above 100 shows that prices are higher than in the base year.
+
+260. Word: nominal
+   номинальный (без учёта инфляции)
+   Meaning: Measured at current prices, not adjusted for inflation.
+   Use: Nominal wages may rise; however, if prices rise faster, real wages fall.
+
+261. Word: disinflation
+   дезинфляция (инфляция замедляется)
+   Meaning: A fall in the rate of inflation: prices still rise, but more slowly.
+   Use: If the inflation rate falls but stays positive, there is disinflation, not deflation, because prices still rise.
+
+262. Word: unemployment benefit
+   пособие по безработице
+   Meaning: A state benefit paid to unemployed people who are looking for work.
+   Use: Unemployment benefit protects the incomes of people out of work; however, if it is too high it may reduce the incentive to work.
+
+263. Word: GNI per head
+   ВНД на душу населения
+   Meaning: Gross national income (GDP plus net income from abroad) divided by the population.
+   Use: The HDI uses GNI per head at PPP, therefore incomes in countries with different price levels can be compared fairly.
+
+264. Word: purchasing power parity (PPP)
+   паритет покупательной способности
+   Meaning: A way of converting incomes between countries that adjusts for differences in their price levels.
+   Use: Prices differ between countries, therefore income per head is converted at PPP to compare living standards fairly.
+
+265. Word: conflict of aims / trade-off
+   конфликт целей / компромисс
+   Meaning: conflict of aims: achieving one aim makes another harder; trade-off: giving up some of one aim to gain another
+   Use: Cutting interest rates may reduce unemployment but raise inflation, therefore there is a conflict of aims.

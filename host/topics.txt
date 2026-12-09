@@ -1,0 +1,159 @@
+ECON LINK 1.2 (Mac) — экономика: макроэкономическая политика, рост, безработица, инфляция, уровень жизни, бедность
+
+Как запустить
+1. На Маке закрой Math Link, Chem Link и Bio Link (только одно приложение может держать калькулятор).
+2. Открой Econ Link на Маке.
+3. На калькуляторе открой EconLink (MENU → EconLink), затем подключи USB.
+USB Flash нужен только для установки обновлений.
+
+Модель
+Claude Sonnet 5.5, reasoning medium, через вход Claude Code на этом Маке.
+Отдельная история чатов: ~/Library/Application Support/EconLink.
+
+Темы
+4.1 Government macroeconomic intervention · 4.2 Fiscal policy · 4.3 Monetary policy ·
+4.4 Supply-side policy · 4.5 Economic growth · 4.6 Employment and unemployment ·
+4.7 Inflation · 5.1 Living standards · 5.2 Poverty.
+
+Готовые ответы — без Мака
+F4, потом ещё раз F4 (или SHIFT F4, или OPTN → Ready answers).
+Набери начало слов: infl, fisc, monet, interest, supply, growth, unemp, hdi, poverty, discuss…
+EXE открывает ответ в стиле mark scheme. На ответе: F1 — спросить ИИ этот же вопрос
+(нужен Мак), F2 — вставить вопрос в черновик, чтобы поправить и отправить.
+В экране поиска F4 переключает «фразы ↔ готовые ответы», набранное слово остаётся.
+
+Готовые фразы — F4
+Формулировки как на экзамене: Define…, Explain two…, Analyse how…, Discuss whether…,
+Using information from the extract…, Which of the following…, (8 marks) и т.п.
+
+MCQ
+Набери вопрос, затем F5 → A) и вариант, F5 → B) … Или OPTN → Question forms → Multiple choice.
+Таблицу вариантов вводи построчно словами.
+
+Формы — OPTN → Question forms
+MCQ A-D; длинный ответ с баллами; определение; сравнение; discuss на 8 баллов;
+эффект политики; конфликт целей; причины/последствия; как измеряют;
+вопрос по тексту/данным; расчёт; диаграмма словами (PPC).
+
+Конспекты без Мака — OPTN → Revision notes
+28 страниц: цели государства и конфликты, фискальная (налоги, бюджет), монетарная,
+supply-side, выбор политики, рост, безработица (типы, меры), инфляция и дефляция,
+уровень жизни (ВВП на душу, HDI), бедность, расчёты, командные слова, слои L1-L4 и оценка (depends on), советы для MCQ, словарь EN-RU (6 страниц).
+
+Ответ ИИ
+WRITE ON PAPER — что писать на листке (для MCQ: ANSWER: буква; для discuss — Conclusion).
+EXPLANATION — почему и какая типичная ошибка.
+ИИ может ошибаться: сверяй ключевые слова с конспектом.
+
+Структура ответа L1–L4 (как учат в школе)
+L1 — что это: факт или определение.
+L2 — кого касается: страна из кейса и её цифры (сравнивай: «unemployment fell from 6.8% to 5.9%»).
+L3 — что дальше: цепочка because → therefore → consequently.
+L4 — всегда ли так: however и it depends on.
+Сколько слоёв: Define/Calculate [2] — L1; Explain [4] — L1+L3 два раза; Analyse [6] — L1+L2+L3;
+Discuss [8] — все четыре. Discuss бывает и на 6: смотри на слово, обе стороны обязательны.
+Лучшие «depends on»: spare capacity (свободные мощности) для любой стимулирующей политики;
+short term vs long term; причина проблемы (cost-push или demand-pull, cyclical или structural).
+ИИ пишет ответ по слоям; в EXPLANATION строка «Layers:» показывает, где какой слой.
+На калькуляторе: OPTN → Revision notes → Exam help → Answer layers L1-L4 и Evaluation.
+Форма Discuss (OPTN → Question forms) теперь спрашивает страну из кейса и её цифры.
+
+=== СЛОВАРЬ: английский = русский ===
+Каждое слово можно найти и на калькуляторе: F4, ещё раз F4, набрать начало слова (например spare).
+
+From the example
+  interest rate — процентная ставка
+  borrowing costs — стоимость кредита
+  households — домохозяйства (обычные люди, семьи)
+  on credit — в кредит
+  consumption — потребление (траты людей)
+  total demand — совокупный спрос
+  inflationary pressure — инфляционное давление (цены тянет вверх)
+  cost-push inflation — инфляция издержек
+
+Question words and linking
+  define / calculate — дай определение / посчитай
+  explain — объясни (причина + почему)
+  analyse — разбери по цепочке
+  discuss — рассмотри за и против + вывод
+  therefore / consequently / as a result — поэтому / следовательно / в итоге
+  however — однако
+  it depends on — это зависит от
+  overall — в целом
+
+Policies (4.1-4.4)
+  fiscal policy — бюджетная (фискальная) политика
+  government spending — госрасходы
+  tax revenue — налоговые доходы
+  budget deficit / surplus — дефицит / профицит бюджета
+  direct / indirect tax — прямой / косвенный налог
+  progressive / regressive / proportional — прогрессивный / регрессивный / пропорциональный
+  monetary policy — денежно-кредитная политика
+  money supply — денежная масса
+  exchange rate — курс валюты
+  expansionary / contractionary — стимулирующая / сдерживающая
+  supply-side policy — политика предложения
+  deregulation — дерегулирование (меньше правил)
+  incentives — стимулы
+  productivity — производительность
+  productive capacity — производственный потенциал
+  spare capacity — свободные мощности
+  time lag — задержка эффекта
+  balance of payments — платёжный баланс
+  redistribution of income — перераспределение доходов
+
+Growth, jobs, inflation (4.5-4.7)
+  economic growth — экономический рост
+  real GDP — реальный ВВП
+  output — объём производства
+  recession — рецессия (спад)
+  unemployment rate — уровень безработицы
+  labour force — рабочая сила
+  full employment — полная занятость
+  frictional / structural — фрикционная / структурная
+  cyclical / seasonal — циклическая / сезонная
+  inflation / deflation — инфляция / дефляция
+  CPI — индекс потребительских цен
+  demand-pull inflation — инфляция спроса
+  purchasing power — покупательная способность
+  savers / lenders / borrowers — вкладчики / кредиторы / заёмщики
+  real wages — реальная зарплата
+
+Living standards, poverty (5.1-5.2)
+  living standards — уровень жизни
+  real GDP per head — реальный ВВП на душу населения
+  HDI — индекс человеческого развития
+  life expectancy — ожидаемая продолжительность жизни
+  absolute / relative poverty — абсолютная / относительная бедность
+  income inequality — неравенство доходов
+  state benefits — пособия
+  minimum wage — минимальная зарплата
+  human capital — человеческий капитал (навыки людей)
+  opportunity cost — альтернативная стоимость (то, от чего отказался)
+
+More words (added to the sheet)
+  aggregate demand (AD) — совокупный спрос
+  aggregate supply (AS) — совокупное предложение
+  central bank — центральный банк
+  national debt — государственный долг
+  crowding out — эффект вытеснения (частных инвестиций)
+  subsidy — субсидия
+  privatisation — приватизация
+  investment — инвестиции (траты фирм на оборудование)
+  infrastructure — инфраструктура
+  disposable income — располагаемый доход (после налогов)
+  consumer confidence — доверие потребителей
+  depreciation of a currency — обесценивание валюты
+  current account — счёт текущих операций (платёжного баланса)
+  wage-price spiral — спираль зарплат и цен
+  trade union — профсоюз
+  menu costs — издержки меню (затраты на смену цен)
+  base year — базовый год
+  nominal — номинальный (без учёта инфляции)
+  disinflation — дезинфляция (инфляция замедляется)
+  unemployment benefit — пособие по безработице
+  GNI per head — ВНД на душу населения
+  purchasing power parity (PPP) — паритет покупательной способности
+  conflict of aims / trade-off — конфликт целей / компромисс
+
+=== конец словаря ===

@@ -1,0 +1,13 @@
+{
+  "name": "EconLink",
+  "version": "1.2",
+  "bundle": "Econ Link.app",
+  "executable": "EconLink",
+  "bundle_id": "local.econlink.app",
+  "swift": [
+    "EconLink.swift",
+    "Voice.swift"
+  ],
+  "g3a": "ECONLINK.g3a",
+  "support": "EconLink"
+}
